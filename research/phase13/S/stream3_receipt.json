@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "counts": {
+    "full_width_archived_stream_events": 4,
+    "archived_hash_checks": 1,
+    "decoded_stream_checks": 1
+  },
+  "verification_units": 6,
+  "total_executed_fredkins": 8727302864,
+  "experiments": [
+    {
+      "label": "full_width_archived_stream_events",
+      "window": 3,
+      "k": 4,
+      "events": 4,
+      "signed_bits": 4,
+      "forward_gates": 4363651432,
+      "roundtrip_gates": 8727302864,
+      "logical_bits": 63502,
+      "rails": 127006,
+      "chart_gates": 1198762528,
+      "power_gates": 3147419688,
+      "table_gates": 4541088,
+      "accumulation_gates": 12928128,
+      "chart_seconds": 2.22708,
+      "power_seconds": 5.14957,
+      "table_seconds": 0.00884438,
+      "accumulation_seconds": 0.0220884,
+      "inverse_seconds": 7.16282,
+      "runner_wall_seconds": 14.673557860999608,
+      "forward_seconds": 7.40758278,
+      "decode_seconds": 0.08612714399987453,
+      "forward_sha256": "ea5af55adb80c6e6a64611878ae361cd4916f437dfa7c18d047839ac5d176b33"
+    }
+  ],
+  "elapsed_seconds": 14.987504710999929,
+  "scope": "CPU simulated Fredkin gates, structured writes after host recognition; no raw dual evaluator, physical hardware, energy or independent replication"
+}

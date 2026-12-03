@@ -2,7 +2,7 @@
 
 **A succinct reversible geometric information architecture**
 
-Experimental research prototype — v0.7.0 research snapshot (through Phase 13Q).
+Experimental research prototype — v0.8.0 research snapshot (through Phase 13T).
 
 The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logical vertices and exact 1,268-bit addresses. It investigates reversible cyclic navigation, graph geodesic distance, sparse writable corrections to a procedural information field, multiscale aggregation, and geometric coordinate representations.
 
@@ -16,6 +16,16 @@ The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logi
 - Original CPU and device verification receipts.
 
 The implementation is externally scheduled, not an autonomous reversible CPU. The current sparse memory holds 12 independently writable 32-bit payloads, not a physically allocated cell at each logical address.
+
+## v0.8.0 research supplement — Phases 13R–T
+
+The [research index](research/phase13/INDEX.md) covers Phases 13A–T.
+
+- [13R — Reversible structured measurement generation](research/phase13/R/README.md): generates chart labels, binomial weights and moment powers from coefficient addresses within clean reversible circuits, then accumulates measurements and reverses the complete retained-input rail state. The four-event stream requires 8,383,569,664 forward Fredkin gates, including weight generation and cleanup. Host stencil recognition and decoding remain conventional; arbitrary raw dual-weight evaluation is not yet compiled.
+- [13S — Shared-window reversible polynomial generation](research/phase13/S/README.md): preserves the same measurement map and reduces the matched stream's forward gate count to 4,363,651,432 (3-bit window) or 4,313,434,560 (4-bit window), at the cost of additional clean table workspace. The 4-bit configuration reduces forward gates by 48.549%; the 3-bit configuration offers a lower-memory tradeoff.
+- [13T — Reversible variable division and Euclidean transposition](research/phase13/T/README.md): clean variable-divisor quotient/remainder, fixed-budget Euclidean gcd and single unsigned floor-transposition circuits, including executed full-width tests. Complete weighted floor recursion, signed normalization and mixed-moment contraction remain outstanding.
+
+All three archive manifests passed, all required C++ components compiled, and fresh verification reproduced all category counts and gate totals: 762 (R), 2,705 (S), and 5,450 (T) heterogeneous verification units. The archived receipts are preserved. These are conventional CPU gate simulations, not GPU experiments, physical hardware measurements or a complete reversible raw observer. See [v0.8.0 release notes](docs/release-v0.8.0.md).
 
 ## v0.7.0 research supplement — Phases 13P–Q
 

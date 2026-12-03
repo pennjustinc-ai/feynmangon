@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "counts": {
+    "rejections": 3
+  },
+  "verification_units": 3,
+  "total_executed_fredkins": 0,
+  "experiments": [],
+  "elapsed_seconds": 0.2460483099994235,
+  "scope": "CPU simulated Fredkin gates, structured writes after host recognition; no raw dual evaluator, physical hardware, energy or independent replication"
+}
