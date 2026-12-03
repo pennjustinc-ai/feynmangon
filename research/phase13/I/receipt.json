@@ -1,0 +1,385 @@
+{
+  "status": "PASS",
+  "N": "3214875667906916125641509632201046058228737366015061217983983920246877929326519894576899925573182793842871050828019790428585302081399091596950210288136868939054086328158462417873968828550257355242766283808100139079401257180153144961045400908125384474167700862815788747696603992256423593384464606037041453619875976950740622387267774436549226661157803552111719602088095165706375543040",
+  "address_bits": 1268,
+  "counts": {
+    "generic_integration_trials": 500,
+    "small_energy_checks": 2016,
+    "small_dense_recovery_trials": 168,
+    "small_recovered_field_coordinates": 77280,
+    "full_width_recovery_trials": 36,
+    "full_width_recovered_field_samples": 450,
+    "independent_correlation_energy_checks": 6,
+    "point_lower_bound_witnesses": 330,
+    "rejection_checks": 3
+  },
+  "total_verification_units": 80789,
+  "full_width_trials": [
+    {
+      "k": 0,
+      "trial": 0,
+      "seconds": 0.0002869020008802181,
+      "energy_queries": 1,
+      "original_point_queries": 0,
+      "filtered_support": 0,
+      "recovered_support": 0
+    },
+    {
+      "k": 0,
+      "trial": 1,
+      "seconds": 0.0002744529992924072,
+      "energy_queries": 1,
+      "original_point_queries": 0,
+      "filtered_support": 0,
+      "recovered_support": 0
+    },
+    {
+      "k": 0,
+      "trial": 2,
+      "seconds": 0.0002593299996078713,
+      "energy_queries": 1,
+      "original_point_queries": 0,
+      "filtered_support": 0,
+      "recovered_support": 0
+    },
+    {
+      "k": 0,
+      "trial": 3,
+      "seconds": 0.0002802819999487838,
+      "energy_queries": 1,
+      "original_point_queries": 0,
+      "filtered_support": 0,
+      "recovered_support": 0
+    },
+    {
+      "k": 0,
+      "trial": 4,
+      "seconds": 0.00025324099988210946,
+      "energy_queries": 1,
+      "original_point_queries": 0,
+      "filtered_support": 0,
+      "recovered_support": 0
+    },
+    {
+      "k": 0,
+      "trial": 5,
+      "seconds": 0.00025447299958614167,
+      "energy_queries": 1,
+      "original_point_queries": 0,
+      "filtered_support": 0,
+      "recovered_support": 0
+    },
+    {
+      "k": 1,
+      "trial": 0,
+      "seconds": 0.021700463999877684,
+      "energy_queries": 5005,
+      "original_point_queries": 16,
+      "filtered_support": 4,
+      "recovered_support": 1
+    },
+    {
+      "k": 1,
+      "trial": 1,
+      "seconds": 0.013833007000357611,
+      "energy_queries": 5006,
+      "original_point_queries": 16,
+      "filtered_support": 4,
+      "recovered_support": 1
+    },
+    {
+      "k": 1,
+      "trial": 2,
+      "seconds": 0.014488241000435664,
+      "energy_queries": 5010,
+      "original_point_queries": 16,
+      "filtered_support": 4,
+      "recovered_support": 1
+    },
+    {
+      "k": 1,
+      "trial": 3,
+      "seconds": 0.014881774000969017,
+      "energy_queries": 5008,
+      "original_point_queries": 16,
+      "filtered_support": 4,
+      "recovered_support": 1
+    },
+    {
+      "k": 1,
+      "trial": 4,
+      "seconds": 0.015062807000504108,
+      "energy_queries": 5009,
+      "original_point_queries": 16,
+      "filtered_support": 4,
+      "recovered_support": 1
+    },
+    {
+      "k": 1,
+      "trial": 5,
+      "seconds": 0.013761157999397255,
+      "energy_queries": 5008,
+      "original_point_queries": 16,
+      "filtered_support": 4,
+      "recovered_support": 1
+    },
+    {
+      "k": 2,
+      "trial": 0,
+      "seconds": 0.028542021000248496,
+      "energy_queries": 10009,
+      "original_point_queries": 32,
+      "filtered_support": 8,
+      "recovered_support": 2
+    },
+    {
+      "k": 2,
+      "trial": 1,
+      "seconds": 0.021829679999427754,
+      "energy_queries": 7478,
+      "original_point_queries": 24,
+      "filtered_support": 6,
+      "recovered_support": 2
+    },
+    {
+      "k": 2,
+      "trial": 2,
+      "seconds": 0.02867455999876256,
+      "energy_queries": 10006,
+      "original_point_queries": 32,
+      "filtered_support": 8,
+      "recovered_support": 2
+    },
+    {
+      "k": 2,
+      "trial": 3,
+      "seconds": 0.02078402600091067,
+      "energy_queries": 7480,
+      "original_point_queries": 24,
+      "filtered_support": 6,
+      "recovered_support": 2
+    },
+    {
+      "k": 2,
+      "trial": 4,
+      "seconds": 0.029316725998796755,
+      "energy_queries": 10018,
+      "original_point_queries": 32,
+      "filtered_support": 8,
+      "recovered_support": 2
+    },
+    {
+      "k": 2,
+      "trial": 5,
+      "seconds": 0.015058109000165132,
+      "energy_queries": 5011,
+      "original_point_queries": 32,
+      "filtered_support": 8,
+      "recovered_support": 2
+    },
+    {
+      "k": 4,
+      "trial": 0,
+      "seconds": 0.06212679999953252,
+      "energy_queries": 19993,
+      "original_point_queries": 64,
+      "filtered_support": 16,
+      "recovered_support": 4
+    },
+    {
+      "k": 4,
+      "trial": 1,
+      "seconds": 0.0313615729992307,
+      "energy_queries": 8713,
+      "original_point_queries": 28,
+      "filtered_support": 7,
+      "recovered_support": 4
+    },
+    {
+      "k": 4,
+      "trial": 2,
+      "seconds": 0.05936749600004987,
+      "energy_queries": 19999,
+      "original_point_queries": 64,
+      "filtered_support": 16,
+      "recovered_support": 4
+    },
+    {
+      "k": 4,
+      "trial": 3,
+      "seconds": 0.03338866300146037,
+      "energy_queries": 11188,
+      "original_point_queries": 36,
+      "filtered_support": 9,
+      "recovered_support": 4
+    },
+    {
+      "k": 4,
+      "trial": 4,
+      "seconds": 0.05799604400090175,
+      "energy_queries": 20009,
+      "original_point_queries": 64,
+      "filtered_support": 16,
+      "recovered_support": 4
+    },
+    {
+      "k": 4,
+      "trial": 5,
+      "seconds": 0.016330723999999464,
+      "energy_queries": 5015,
+      "original_point_queries": 64,
+      "filtered_support": 16,
+      "recovered_support": 4
+    },
+    {
+      "k": 8,
+      "trial": 0,
+      "seconds": 0.12169946500034712,
+      "energy_queries": 40017,
+      "original_point_queries": 128,
+      "filtered_support": 32,
+      "recovered_support": 8
+    },
+    {
+      "k": 8,
+      "trial": 1,
+      "seconds": 0.07845826499942632,
+      "energy_queries": 26189,
+      "original_point_queries": 100,
+      "filtered_support": 25,
+      "recovered_support": 8
+    },
+    {
+      "k": 8,
+      "trial": 2,
+      "seconds": 0.11875546500050405,
+      "energy_queries": 39975,
+      "original_point_queries": 128,
+      "filtered_support": 32,
+      "recovered_support": 8
+    },
+    {
+      "k": 8,
+      "trial": 3,
+      "seconds": 0.07881276799889747,
+      "energy_queries": 24952,
+      "original_point_queries": 96,
+      "filtered_support": 24,
+      "recovered_support": 8
+    },
+    {
+      "k": 8,
+      "trial": 4,
+      "seconds": 0.12580630400043447,
+      "energy_queries": 39997,
+      "original_point_queries": 128,
+      "filtered_support": 32,
+      "recovered_support": 8
+    },
+    {
+      "k": 8,
+      "trial": 5,
+      "seconds": 0.018111403998773312,
+      "energy_queries": 5035,
+      "original_point_queries": 128,
+      "filtered_support": 32,
+      "recovered_support": 8
+    },
+    {
+      "k": 12,
+      "trial": 0,
+      "seconds": 0.18190600399975665,
+      "energy_queries": 60011,
+      "original_point_queries": 192,
+      "filtered_support": 48,
+      "recovered_support": 12
+    },
+    {
+      "k": 12,
+      "trial": 1,
+      "seconds": 0.13724332499987213,
+      "energy_queries": 44937,
+      "original_point_queries": 160,
+      "filtered_support": 40,
+      "recovered_support": 12
+    },
+    {
+      "k": 12,
+      "trial": 2,
+      "seconds": 0.18004289000054996,
+      "energy_queries": 59963,
+      "original_point_queries": 192,
+      "filtered_support": 48,
+      "recovered_support": 12
+    },
+    {
+      "k": 12,
+      "trial": 3,
+      "seconds": 0.14049971500026004,
+      "energy_queries": 46186,
+      "original_point_queries": 164,
+      "filtered_support": 41,
+      "recovered_support": 12
+    },
+    {
+      "k": 12,
+      "trial": 4,
+      "seconds": 0.18712544699883438,
+      "energy_queries": 59984,
+      "original_point_queries": 192,
+      "filtered_support": 48,
+      "recovered_support": 12
+    },
+    {
+      "k": 12,
+      "trial": 5,
+      "seconds": 0.020945739999660873,
+      "energy_queries": 5050,
+      "original_point_queries": 192,
+      "filtered_support": 48,
+      "recovered_support": 12
+    }
+  ],
+  "benchmarks": {
+    "0": {
+      "median_seconds": 0.00026689149945013924,
+      "median_energy_queries": 1.0,
+      "max_energy_queries": 1,
+      "max_original_point_queries": 0
+    },
+    "1": {
+      "median_seconds": 0.01468500750070234,
+      "median_energy_queries": 5008.0,
+      "max_energy_queries": 5010,
+      "max_original_point_queries": 16
+    },
+    "2": {
+      "median_seconds": 0.025185850499838125,
+      "median_energy_queries": 8743.0,
+      "max_energy_queries": 10018,
+      "max_original_point_queries": 32
+    },
+    "4": {
+      "median_seconds": 0.04569235350118106,
+      "median_energy_queries": 15590.5,
+      "max_energy_queries": 20009,
+      "max_original_point_queries": 64
+    },
+    "8": {
+      "median_seconds": 0.09878411649970076,
+      "median_energy_queries": 33082.0,
+      "max_energy_queries": 40017,
+      "max_original_point_queries": 128
+    },
+    "12": {
+      "median_seconds": 0.160271302500405,
+      "median_energy_queries": 53074.5,
+      "max_energy_queries": 60011,
+      "max_original_point_queries": 192
+    }
+  },
+  "point_only_lower_bound": "803718916976729031410377408050261514557184341503765304495995980061719482331629973644224981393295698460717762707004947607146325520349772899237552572034217234763521582039615604468492207137564338810691570952025034769850314295038286240261350227031346118541925215703947186924150998064105898346116151509260363404968994237685155596816943609137306665289450888027929900522023791426593885760",
+  "recovery_k_upper_inclusive": "627905403888069555789357350039266808247800266799816644137496859423218345571585916909550766713512264422435752114847615318083066812773260077529337946901732214659001235968449690991009536826222139695852789806269558413945558042998661125204179864868239155110879074768708739784492967237582733082903243366609658910132026748191527810013237194638520832257383506271820234782831087052026473",
+  "elapsed_seconds": 3.47336716800055,
+  "scope": "Promised top-scale sparse recovery with exact filtered regional energy access; synthetic observer timings exclude setup; no GPU or physical advantage."
+}

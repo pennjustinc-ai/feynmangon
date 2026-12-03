@@ -2,7 +2,7 @@
 
 **A succinct reversible geometric information architecture**
 
-Experimental research prototype — v0.2.0 research update.
+Experimental research prototype — v0.3.0 research snapshot (through Phase 13J).
 
 The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logical vertices and exact 1,268-bit addresses. It investigates reversible cyclic navigation, graph geodesic distance, sparse writable corrections to a procedural information field, multiscale aggregation, and geometric coordinate representations.
 
@@ -16,6 +16,17 @@ The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logi
 - Original CPU and device verification receipts.
 
 The implementation is externally scheduled, not an autonomous reversible CPU. The current sparse memory holds 12 independently writable 32-bit payloads, not a physically allocated cell at each logical address.
+
+## v0.3.0 research supplement — Phases 13G–J
+
+The [complete research index](research/phase13/INDEX.md) now covers Phases 13A–J. The new phases address synthesis complexity and exact sparse recovery:
+
+- [13G — Synthesis support lower bounds](research/phase13/G/README.md): lower bounds on explicit top-scale support for same-origin one-secondary-translate constructions; an exact random-access orbit-difference oracle.
+- [13H — Exact synthesis minima](research/phase13/H/README.md): top-only nullspace minimum support N/640; unique minimum-support representations below N/1280; exact optimum 3N/5 − 768 for a specified two-point target, versus four translates for a specified four-point stencil. Absolute coefficient access for sparse admissible targets.
+- [13I — Regional sparse recovery](research/phase13/I/README.md): exact reconstruction of promised top-scale k-sparse coefficients for 4k < N/1280 using O(k log N) regional observations and O(k) point observations. Deterministic point-only worst-case detection lower bound ceil(N/4) for the four-sparse class.
+- [13J — Algebraic recovery and modular measurement](research/phase13/J/README.md): at most 4k+1 exact support moments plus 16k point observations, or 8k signed linear moments with no point observations, under the inherited promise. Modular moments reduce high-precision response payload subject to data-dependent prime screening.
+
+All four new phase verifiers completed successfully on a fresh CPU rerun; original receipts and SHA-256 manifests are preserved. These are conditional exact recovery algorithms for specified observation interfaces; efficient acquisition of measurements from unknown raw data, noise robustness, general multiscale recovery and global synthesis optimality remain unresolved. No new GPU, physical reversibility, speed advantage or priority claim. See [v0.3.0 release notes](docs/release-v0.3.0.md).
 
 ## v0.2.0 research supplement — Phases 13A–F
 
@@ -79,7 +90,7 @@ Original receipts: [packed](benchmarks/packed.json), [coordinate](benchmarks/coo
 | webgpu/ | Browser host, custom shader adapter and reproducible build |
 | benchmarks/ | Original experimental receipts and comparison |
 | docs/ | Reproduction guide, audit and roadmap |
-| research/phase13/ | Exact geometric aggregation, linear algebra, spectral analysis and synthesis |
+| research/phase13/ | Exact geometric aggregation, linear algebra, spectral analysis, synthesis and sparse recovery |
 
 ## Scientific scope
 
