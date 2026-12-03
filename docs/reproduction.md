@@ -67,7 +67,7 @@ From the root:
 python webgpu/build.py --aquarius "$AQUARIUS" --trace circuits/trace_full
 ```
 
-The build requires four exact upstream files; their SHA-256 values are in webgpu/build.py. It removes the original shader entry points and state-buffer bindings, adds the project's serial adapter, and embeds the fixture tables, pinned full-trace manifest and host code. It fails if the output is not byte-identical to the tested Phase 12 laboratory.
+For local reproduction only, obtain the upstream checkout separately; do not redistribute the generated combined HTML or upstream fixtures until the applicable licenses are confirmed. The build requires four exact upstream files; their SHA-256 values are in webgpu/build.py. It removes the original shader entry points and state-buffer bindings, adds the project's serial adapter, and embeds the fixture tables, pinned full-trace manifest and host code. It fails if the output is not byte-identical to the tested Phase 12 laboratory.
 
 Expected HTML SHA-256:
 

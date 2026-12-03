@@ -2,7 +2,7 @@
 
 **A succinct reversible geometric information architecture**
 
-Experimental research prototype — private pre-release development snapshot.
+Experimental research prototype — v0.1.0 release candidate.
 
 The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logical vertices and exact 1,268-bit addresses. It investigates reversible cyclic navigation, graph geodesic distance, sparse writable corrections to a procedural information field, multiscale aggregation, and geometric coordinate representations.
 
@@ -53,7 +53,7 @@ Both modes completed 24,990,080 controlled swaps including reversal, passed 15 f
 | Full round trip | 21.103 s | 46.557 s |
 | Active state bytes | 153,784 | 615,136 |
 
-The coordinate implementation was approximately 2.21 times slower and used four times the active state storage in this matched serial workload. These are single-run measurements; wall time includes host verification and trace reads. Active state is not total memory. There is no measured general-purpose speedup or physical-energy advantage.
+The coordinate implementation was approximately 2.21 times as long to execute and used four times the active state storage in this matched serial workload. These are single-run measurements; wall time includes host verification and trace reads. Active state is not total memory. There is no measured general-purpose speedup or physical-energy advantage.
 
 Original receipts: [packed](benchmarks/packed.json), [coordinate](benchmarks/coordinate.json), [full device run](benchmarks/device-full.json).
 
@@ -76,4 +76,4 @@ Logical reversibility does not imply thermodynamic reversibility. The prototype 
 
 ## Attribution and licensing
 
-[Aquarius](https://github.com/aquariuslab/aquarius) supplies the upstream coordinate codecs and controlled-swap functions. Upstream code and data are not vendored; the reproducible build uses a locally supplied, hash-pinned checkout. See [third-party notices](THIRD_PARTY_NOTICES.md). The original Feynmangon project's license is pending owner approval. No public release or formal version tag has been made.
+[Aquarius](https://github.com/aquariuslab/aquarius) supplies the upstream coordinate codecs and controlled-swap functions. Upstream code and data are not vendored; the reproducible build uses a locally supplied, hash-pinned checkout. See [third-party notices](THIRD_PARTY_NOTICES.md). The original Feynmangon software is licensed under the [MIT License](LICENSE). Aquarius components remain subject to their own terms. The generated combined HTML and upstream fixtures are not distributed in this repository. See the [publication audit](docs/publication-audit.md) and [release notes](docs/release-v0.1.0.md).

@@ -8,7 +8,7 @@ Exact N:
 
     3214875667906916125641509632201046058228737366015061217983983920246877929326519894576899925573182793842871050828019790428585302081399091596950210288136868939054086328158462417873968828550257355242766283808100139079401257180153144961045400908125384474167700862815788747696603992256423593384464606037041453619875976950740622387267774436549226661157803552111719602088095165706375543040
 
-N has 382 decimal digits and a 1268-bit address width. The criterion is an area error for a regular 2N-sided polygon inscribed in the unit circle (or equivalently an N-gon's half perimeter deficit). A literal N-sided polygon area would use (N/2) sin(2π/N) instead. The computational object uses Z/NZ; no physical polygon or separate storage at each vertex is claimed.
+N has 382 decimal digits and a 1268-bit address width. The criterion is an area error for a regular 2N-sided polygon inscribed in the unit circle (or equivalently an N-gon's half perimeter deficit). A literal N-sided polygon area would use (N/2) sin(2π/N) instead. The tolerance is an absolute area-error bound, not a proof of identical decimal rounding to 762 places. The computational object uses Z/NZ; no physical polygon or separate storage at each vertex is claimed.
 
 The exact rational certificate in circuits/certify_area.py bounds π via Machin's formula and alternating arctangent series, then bounds x − sin(x) by x³/6 − x⁵/120 and x³/6. Strict separation at N and N−1, together with monotonicity, establishes minimality for the chosen criterion.
 
