@@ -1,0 +1,193 @@
+{
+  "status": "PASS",
+  "counts": {
+    "exhaustive_additions": 1244,
+    "exhaustive_signed_products": 7490,
+    "intermediate_additions": 72,
+    "intermediate_signed_products": 53,
+    "full_width_additions": 73,
+    "full_width_signed_products": 35,
+    "matched_reference_products": 15,
+    "invalid_input_rejections": 5,
+    "continuous_stream_replays": 2,
+    "reference_stream_replay": 1,
+    "continuous_stream_decode_replay": 1,
+    "decoded_gate_measurement_states": 1
+  },
+  "total_verification_units": 8992,
+  "optimized_executed_fredkins": 1710648638,
+  "reference_executed_fredkins": 13376464986,
+  "total_executed_fredkins": 15087113624,
+  "adder": {
+    "width": 1279,
+    "logical_wires": 7672,
+    "clean_scratch_bits": 5114,
+    "NOT": 2558,
+    "CNOT": 29413,
+    "Toffoli": 20452,
+    "logical_gate_count": 52423,
+    "fredkin_gate_count": 93327
+  },
+  "reference_adder": {
+    "width": 1279,
+    "logical_wires": 11511,
+    "scratch_bits_excluding_two_inputs": 8953,
+    "NOT": 2558,
+    "CNOT": 39649,
+    "Toffoli": 20460,
+    "logical_gate_count": 62667,
+    "fredkin_gate_count": 103587
+  },
+  "full_width_adder": {
+    "trials": 73,
+    "median_forward_seconds": 9.0256e-05
+  },
+  "full_width_products": {
+    "1": {
+      "trials": 5,
+      "forward_gates_each": 101001,
+      "logical_bits": 8952,
+      "median_forward_seconds": 0.000116715,
+      "median_inverse_seconds": 0.000129023
+    },
+    "4": {
+      "trials": 5,
+      "forward_gates_each": 404004,
+      "logical_bits": 8955,
+      "median_forward_seconds": 0.000743183,
+      "median_inverse_seconds": 0.000741761
+    },
+    "8": {
+      "trials": 5,
+      "forward_gates_each": 808008,
+      "logical_bits": 8959,
+      "median_forward_seconds": 0.00128996,
+      "median_inverse_seconds": 0.00136616
+    },
+    "16": {
+      "trials": 5,
+      "forward_gates_each": 1616016,
+      "logical_bits": 8967,
+      "median_forward_seconds": 0.00271173,
+      "median_inverse_seconds": 0.0024611
+    },
+    "32": {
+      "trials": 5,
+      "forward_gates_each": 3232032,
+      "logical_bits": 8983,
+      "median_forward_seconds": 0.00579678,
+      "median_inverse_seconds": 0.00487863
+    },
+    "64": {
+      "trials": 5,
+      "forward_gates_each": 6464064,
+      "logical_bits": 9015,
+      "median_forward_seconds": 0.0106651,
+      "median_inverse_seconds": 0.0109211
+    },
+    "1279": {
+      "trials": 5,
+      "forward_gates_each": 129180279,
+      "logical_bits": 10230,
+      "median_forward_seconds": 0.200781,
+      "median_inverse_seconds": 0.189244
+    }
+  },
+  "matched_products": [
+    {
+      "b": 4,
+      "new": {
+        "trials": 5,
+        "forward_gates_each": 404004,
+        "logical_bits": 8955,
+        "median_forward_seconds": 0.000743183,
+        "median_inverse_seconds": 0.000741761
+      },
+      "reference": {
+        "trials": 5,
+        "forward_gates_each": 142302819,
+        "logical_bits": 14069,
+        "median_forward_seconds": 0.218775
+      }
+    },
+    {
+      "b": 32,
+      "new": {
+        "trials": 5,
+        "forward_gates_each": 3232032,
+        "logical_bits": 8983,
+        "median_forward_seconds": 0.00579678,
+        "median_inverse_seconds": 0.00487863
+      },
+      "reference": {
+        "trials": 5,
+        "forward_gates_each": 142302819,
+        "logical_bits": 14069,
+        "median_forward_seconds": 0.127001
+      }
+    },
+    {
+      "b": 1279,
+      "new": {
+        "trials": 5,
+        "forward_gates_each": 129180279,
+        "logical_bits": 10230,
+        "median_forward_seconds": 0.200781,
+        "median_inverse_seconds": 0.189244
+      },
+      "reference": {
+        "trials": 5,
+        "forward_gates_each": 142302819,
+        "logical_bits": 14069,
+        "median_forward_seconds": 0.224267
+      }
+    }
+  ],
+  "stream_replays": [
+    {
+      "b": 4,
+      "mode": "stream",
+      "forward_gates": 12928128,
+      "roundtrip_gates": 25856256,
+      "logical_bits": 57569,
+      "rails": 115140,
+      "forward_seconds": 0.0226958,
+      "inverse_seconds": 0.0191415,
+      "runner_wall_seconds": 0.05676861099982489,
+      "forward_sha256": "ea5af55adb80c6e6a64611878ae361cd4916f437dfa7c18d047839ac5d176b33"
+    },
+    {
+      "b": 32,
+      "mode": "stream",
+      "forward_gates": 103425024,
+      "roundtrip_gates": 206850048,
+      "logical_bits": 57681,
+      "rails": 115364,
+      "forward_seconds": 0.140283,
+      "inverse_seconds": 0.133258,
+      "runner_wall_seconds": 0.2878449859999819,
+      "forward_sha256": "ea5af55adb80c6e6a64611878ae361cd4916f437dfa7c18d047839ac5d176b33"
+    }
+  ],
+  "matched_reference_stream": {
+    "mode": "stream",
+    "forward_gates": 4553690208,
+    "roundtrip_gates": 9107380416,
+    "logical_bits": 66508,
+    "rails": 133018,
+    "forward_seconds": 5.41691,
+    "inverse_seconds": 5.37984,
+    "runner_wall_seconds": 10.833030131000214,
+    "forward_sha256": "ea5af55adb80c6e6a64611878ae361cd4916f437dfa7c18d047839ac5d176b33"
+  },
+  "decoder_setup_seconds": 0.8724587279994012,
+  "decode_seconds": 0.08745911699952558,
+  "recovered": {
+    "739714927998157672672844140354848584632644543429763733899282771742060738887495852089410976294800782851604443601144650770309180866264046546362443772002245301035689962406876768358323884367013989344153083534878578802796722978284768728344396241435255627085064775392844363587917683812283239190846570315229178177282252185899028190586445057015290318278667278962646540149967751763612687035": 7,
+    "739714929181402571105238656595027367497058906575122482440774740700285567090125255274366673339016131845116644346919241806593004838747330143683970815750354150967053742172325211020098985100996896591869898979606639676092291287708702301109231956905866251059474727005299197785528358310367641638023651676160242574550644381449003426678954650030732793369143419002179631914485930324060035771": -7,
+    "739714927998157672672844140354848584632644543429763733899282771742060738887495852089410976294800782851604443601144650770309180866264046546362443772002245301035689962406876768358323884367013989344153083534878578802796722978284768728344396241435255627085064775392844363587917683812283239190846570315229178177282252185899028190586445057015290318278667278962646540149967751763612687036": -7,
+    "739714929181402571105238656595027367497058906575122482440774740700285567090125255274366673339016131845116644346919241806593004838747330143683970815750354150967053742172325211020098985100996896591869898979606639676092291287708702301109231956905866251059474727005299197785528358310367641638023651676160242574550644381449003426678954650030732793369143419002179631914485930324060035772": 7
+  },
+  "elapsed_seconds": 20.70765241700019,
+  "scope": "Actual Fredkin CPU simulation; signed inputs fixed declared b; full forward/inverse verification; archived raw weights replayed, generation not rerun or reversed; observer and decoder conventional; no hardware claim."
+}

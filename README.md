@@ -2,7 +2,7 @@
 
 **A succinct reversible geometric information architecture**
 
-Experimental research prototype — v0.6.0 research snapshot (through Phase 13O).
+Experimental research prototype — v0.7.0 research snapshot (through Phase 13Q).
 
 The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logical vertices and exact 1,268-bit addresses. It investigates reversible cyclic navigation, graph geodesic distance, sparse writable corrections to a procedural information field, multiscale aggregation, and geometric coordinate representations.
 
@@ -16,6 +16,15 @@ The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logi
 - Original CPU and device verification receipts.
 
 The implementation is externally scheduled, not an autonomous reversible CPU. The current sparse memory holds 12 independently writable 32-bit payloads, not a physically allocated cell at each logical address.
+
+## v0.7.0 research supplement — Phases 13P–Q
+
+The [research index](research/phase13/INDEX.md) covers Phases 13A–Q.
+
+- [13P — Reversible modular measurement accumulation](research/phase13/P/README.md): compiles clean Mersenne modular addition and multiply-accumulate into dual-rail Fredkin gates. The original continuous four-event experiment accumulates eight persistent measurement residues, reverses the gate trace to restore all rails, and decodes the four hidden coefficients from the forward state. Host-side dual-weight evaluation, loading, I/O and decoding remain conventional.
+- [13Q — Width-sensitive reversible modular accumulation](research/phase13/Q/README.md): reduces the full-width adder from 103,587 to 93,327 Fredkin gates and its clean scratch from 8,953 to 5,114 logical bits. A signed b-bit increment uses b(79w−40) forward Fredkins, with w=1279. For the matched four-event replay with increments fitting b=4, forward gates fall from 4,553,690,208 to 12,928,128 (about 352-fold fewer); b=32 uses 103,425,024. All replayed forward residues match the archived state and the inverse restores every rail.
+
+Both archive manifests passed; all required C++ binaries compiled locally. Fresh 13P arithmetic and 13Q verification passed with identical category counts and gate execution totals (5,234 and 8,992 heterogeneous verification units respectively). A fresh 13P continuous-stream attempt regenerated all four weight vectors and passed their comparisons, but exceeded the 35-second local timeout during the runner; its original complete PASS receipt is preserved. The fresh 13Q replay independently reproduces that archived forward state using supplied archived weights, including the original reference circuit, and decodes the result. These are conventional CPU gate simulations, not new GPU experiments, gate-compiled weight generation or physical energy measurements. See [v0.7.0 release notes](docs/release-v0.7.0.md).
 
 ## v0.6.0 research supplement — Phases 13N–O
 
