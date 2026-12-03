@@ -2,7 +2,7 @@
 
 **A succinct reversible geometric information architecture**
 
-Experimental research prototype — v0.9.0 research snapshot (through Phase 13V).
+Experimental research prototype — v0.10.0 research snapshot (through Phase 13X).
 
 The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logical vertices and exact 1,268-bit addresses. It investigates reversible cyclic navigation, graph geodesic distance, sparse writable corrections to a procedural information field, multiscale aggregation, and geometric coordinate representations.
 
@@ -16,6 +16,15 @@ The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logi
 - Original CPU and device verification receipts.
 
 The implementation is externally scheduled, not an autonomous reversible CPU. The current sparse memory holds 12 independently writable 32-bit payloads, not a physically allocated cell at each logical address.
+
+## v0.10.0 research supplement — Phases 13W–X
+
+The [research index](research/phase13/INDEX.md) covers Phases 13A–X.
+
+- [13W — Generalized reversible mixed moments](research/phase13/W/README.md): extends continuous reversible floor recursion to the triangular family of unscaled modular moments F[r,s] with r+s<=D. The supported degree is 1–8 subject to invertible power-sum denominators. The original full-width experiments cover degree 3 and degree 4; degree 8 is tested at intermediate width. Integer history and polynomial contraction are generated and uncomputed in one gate machine.
+- [13X — Continuous reversible restricted polynomial sums](research/phase13/X/README.md): uses two floor histories and an exact difference identity to compute restricted power sums for modular interval membership from the original five integer inputs. Histories, contractions, offset normalization and combination are gate-computed and uncomputed. Supports maximum power J=0–7 within the stated domain; the archived full-width tests cover J=0 and J=1. An insufficient budget suppresses output and flags incompletion.
+
+Both archive manifests passed and both C++ interpreters compiled. Fresh W verification completed four small/intermediate-width batches (1,329 cases, matching 4,960,234,314 roundtrip Fredkins) before the local execution limit; its width-31 degree-8 and two full-width batches were not freshly reproduced. Fresh X verification reproduced all five small/intermediate-width batches (3,017 cases and 5,736,125,128 roundtrip Fredkins); its three full-width batches were not rerun. Original complete PASS receipts are preserved. No fresh complete PASS is asserted for either phase. These are CPU gate simulations, not physical hardware or GPU execution. See [v0.10.0 release notes](docs/release-v0.10.0.md).
 
 ## v0.9.0 research supplement — Phases 13U–V
 

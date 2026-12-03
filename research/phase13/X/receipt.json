@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "phase": "13X",
+  "scope": "CPU Fredkin truth-table simulations; no physical or GPU execution; batch wall times overlap",
+  "totals": {
+    "cases": 3020,
+    "complete": 2948,
+    "incomplete": 72,
+    "verified_residues": 9104,
+    "roundtrip_gates": 110461287312,
+    "seconds": 123.67392303499946
+  },
+  "batches": [
+    {
+      "receipt": "receipt_full0.json",
+      "label": "full0",
+      "width": 1279,
+      "max_power": 0,
+      "cases": 1,
+      "complete": 1,
+      "incomplete": 0,
+      "verified_residues": 1,
+      "roundtrip_gates": 37915230828,
+      "seconds": 40.59499336799945
+    },
+    {
+      "receipt": "receipt_full1.json",
+      "label": "full1",
+      "width": 1279,
+      "max_power": 1,
+      "cases": 1,
+      "complete": 1,
+      "incomplete": 0,
+      "verified_residues": 2,
+      "roundtrip_gates": 47828866390,
+      "seconds": 51.36186926499977
+    },
+    {
+      "receipt": "receipt_fullboundary.json",
+      "label": "fullboundary",
+      "width": 1279,
+      "max_power": 1,
+      "cases": 1,
+      "complete": 1,
+      "incomplete": 0,
+      "verified_residues": 2,
+      "roundtrip_gates": 18981064966,
+      "seconds": 22.81399343999965
+    },
+    {
+      "receipt": "receipt_w17_j5.json",
+      "label": "w17_j5",
+      "width": 17,
+      "max_power": 5,
+      "cases": 18,
+      "complete": 16,
+      "incomplete": 2,
+      "verified_residues": 96,
+      "roundtrip_gates": 2243152980,
+      "seconds": 3.2846565830004693
+    },
+    {
+      "receipt": "receipt_w31_j7.json",
+      "label": "w31_j7",
+      "width": 31,
+      "max_power": 7,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 40,
+      "roundtrip_gates": 1767922588,
+      "seconds": 2.1788466890002383
+    },
+    {
+      "receipt": "receipt_w3_j2.json",
+      "label": "w3_j2",
+      "width": 3,
+      "max_power": 2,
+      "cases": 2846,
+      "complete": 2786,
+      "incomplete": 60,
+      "verified_residues": 8358,
+      "roundtrip_gates": 776565168,
+      "seconds": 1.6588855539994256
+    },
+    {
+      "receipt": "receipt_w5_j3.json",
+      "label": "w5_j3",
+      "width": 5,
+      "max_power": 3,
+      "cases": 90,
+      "complete": 85,
+      "incomplete": 5,
+      "verified_residues": 340,
+      "roundtrip_gates": 220425948,
+      "seconds": 0.4707850510003482
+    },
+    {
+      "receipt": "receipt_w7_j4.json",
+      "label": "w7_j4",
+      "width": 7,
+      "max_power": 4,
+      "cases": 57,
+      "complete": 53,
+      "incomplete": 4,
+      "verified_residues": 265,
+      "roundtrip_gates": 728058444,
+      "seconds": 1.3098930850001125
+    }
+  ]
+}
