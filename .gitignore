@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+trace_full/
+trace_smoke/
+.DS_Store
