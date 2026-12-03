@@ -1,0 +1,21 @@
+small verified 170
+small verified 330
+small verified 490
+small verified 650
+small verified 2690
+matched 1 0
+matched 1 1
+matched 1 2
+matched 2 0
+matched 2 1
+matched 2 2
+matched 4 0
+matched 4 1
+matched 4 2
+matched 8 0
+matched 8 1
+matched 8 2
+matched 12 0
+matched 12 1
+matched 12 2
+core complete {'weighted_floor_cases': 1000, 'restricted_power_cases': 1000, 'accelerator_reference_cases': 30, 'small_dual_coordinates': 12990, 'address_weight_coordinates': 12990, 'small_dense_raw_recoveries': 45, 'raw_undo_cases': 45, 'prime_certificate': 1, 'full_address_weight_cases': 95, 'adversarial_cut_trials': 5, 'full_exact_undo_cases': 30, 'full_deterministic_recovery_cases': 15, 'full_direct_recovery_cases': 15, 'full_dual_cases': 8}

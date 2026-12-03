@@ -1,0 +1,509 @@
+{
+  "status": "PASS",
+  "N": "3214875667906916125641509632201046058228737366015061217983983920246877929326519894576899925573182793842871050828019790428585302081399091596950210288136868939054086328158462417873968828550257355242766283808100139079401257180153144961045400908125384474167700862815788747696603992256423593384464606037041453619875976950740622387267774436549226661157803552111719602088095165706375543040",
+  "prime_bits": 1279,
+  "counts": {
+    "weighted_floor_cases": 1000,
+    "restricted_power_cases": 1000,
+    "accelerator_reference_cases": 30,
+    "small_dual_coordinates": 12990,
+    "address_weight_coordinates": 12990,
+    "small_dense_raw_recoveries": 45,
+    "raw_undo_cases": 45,
+    "prime_certificate": 1,
+    "full_address_weight_cases": 95,
+    "adversarial_cut_trials": 5,
+    "full_exact_undo_cases": 30,
+    "full_deterministic_recovery_cases": 15,
+    "full_direct_recovery_cases": 15,
+    "full_dual_cases": 8,
+    "full_width_raw_stencil_checks": 3
+  },
+  "total_verification_units": 28272,
+  "benchmarks": {
+    "1": {
+      "deterministic": {
+        "median_decode_ms": 0.03754599993044394,
+        "median_update_ms": 0.060491000112961046,
+        "register_bytes": 320,
+        "actual_support": [
+          1,
+          1,
+          1
+        ],
+        "degrees": [
+          1,
+          1,
+          1
+        ]
+      },
+      "direct": {
+        "median_decode_ms": 0.028332000056252582,
+        "median_update_ms": 0.03687599974000477,
+        "register_bytes": 320,
+        "actual_support": [
+          1,
+          1,
+          1
+        ],
+        "degrees": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "2": {
+      "deterministic": {
+        "median_decode_ms": 15.469837999717129,
+        "median_update_ms": 0.1233050002156233,
+        "register_bytes": 640,
+        "actual_support": [
+          2,
+          2,
+          2
+        ],
+        "degrees": [
+          2,
+          2,
+          2
+        ]
+      },
+      "direct": {
+        "median_decode_ms": 24.517665000075795,
+        "median_update_ms": 0.09137699998973403,
+        "register_bytes": 640,
+        "actual_support": [
+          2,
+          2,
+          2
+        ],
+        "degrees": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "4": {
+      "deterministic": {
+        "median_decode_ms": 93.37115599964818,
+        "median_update_ms": 0.289572999918164,
+        "register_bytes": 1280,
+        "actual_support": [
+          4,
+          4,
+          4
+        ],
+        "degrees": [
+          4,
+          4,
+          4
+        ]
+      },
+      "direct": {
+        "median_decode_ms": 99.0739809999468,
+        "median_update_ms": 0.25345999983983347,
+        "register_bytes": 1280,
+        "actual_support": [
+          4,
+          4,
+          4
+        ],
+        "degrees": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "8": {
+      "deterministic": {
+        "median_decode_ms": 402.7550499999961,
+        "median_update_ms": 0.8824319997984276,
+        "register_bytes": 2560,
+        "actual_support": [
+          8,
+          8,
+          8
+        ],
+        "degrees": [
+          8,
+          8,
+          8
+        ]
+      },
+      "direct": {
+        "median_decode_ms": 381.4230689999931,
+        "median_update_ms": 0.8366140000362066,
+        "register_bytes": 2560,
+        "actual_support": [
+          8,
+          8,
+          8
+        ],
+        "degrees": [
+          8,
+          8,
+          8
+        ]
+      }
+    },
+    "12": {
+      "deterministic": {
+        "median_decode_ms": 880.1147210001545,
+        "median_update_ms": 1.6526059998795972,
+        "register_bytes": 3840,
+        "actual_support": [
+          12,
+          12,
+          12
+        ],
+        "degrees": [
+          12,
+          12,
+          12
+        ]
+      },
+      "direct": {
+        "median_decode_ms": 973.3990390000145,
+        "median_update_ms": 1.5213990000120248,
+        "register_bytes": 3840,
+        "actual_support": [
+          12,
+          12,
+          12
+        ],
+        "degrees": [
+          12,
+          12,
+          12
+        ]
+      }
+    }
+  },
+  "raw_stencil": {
+    "status": "PASS",
+    "adversarial_old_cut": true,
+    "raw_updates": 4,
+    "deterministic_register_bytes": 1280,
+    "deterministic_update_seconds": 36.71495555099955,
+    "deterministic_each_write_seconds": [
+      9.37489055199967,
+      9.27583224099999,
+      8.905475999999908,
+      9.158756757999981
+    ],
+    "deterministic_decode_seconds": 0.07960602899993319,
+    "baseline_register_bytes": 5120,
+    "baseline_update_seconds": 0.0021100109997860272,
+    "baseline_decode_seconds": 1.4003247290002037,
+    "verification_units": 3,
+    "elapsed_seconds": 38.19803016900005
+  },
+  "core_elapsed_seconds": 66.75732259400002,
+  "runs": [
+    {
+      "mode": "deterministic",
+      "k": 1,
+      "trial": 0,
+      "actual_support": 1,
+      "update_seconds": 6.0491000112961046e-05,
+      "decode_seconds": 4.387599983601831e-05,
+      "packed_bytes": 320,
+      "degree": 1
+    },
+    {
+      "mode": "direct",
+      "k": 1,
+      "trial": 0,
+      "actual_support": 1,
+      "update_seconds": 3.8687999676767504e-05,
+      "decode_seconds": 3.177700000378536e-05,
+      "packed_bytes": 320,
+      "degree": 1
+    },
+    {
+      "mode": "deterministic",
+      "k": 1,
+      "trial": 1,
+      "actual_support": 1,
+      "update_seconds": 7.91689999459777e-05,
+      "decode_seconds": 3.712600027938606e-05,
+      "packed_bytes": 320,
+      "degree": 1
+    },
+    {
+      "mode": "direct",
+      "k": 1,
+      "trial": 1,
+      "actual_support": 1,
+      "update_seconds": 3.5774000025412533e-05,
+      "decode_seconds": 2.561899964348413e-05,
+      "packed_bytes": 320,
+      "degree": 1
+    },
+    {
+      "mode": "deterministic",
+      "k": 1,
+      "trial": 2,
+      "actual_support": 1,
+      "update_seconds": 5.66039998375345e-05,
+      "decode_seconds": 3.754599993044394e-05,
+      "packed_bytes": 320,
+      "degree": 1
+    },
+    {
+      "mode": "direct",
+      "k": 1,
+      "trial": 2,
+      "actual_support": 1,
+      "update_seconds": 3.687599974000477e-05,
+      "decode_seconds": 2.8332000056252582e-05,
+      "packed_bytes": 320,
+      "degree": 1
+    },
+    {
+      "mode": "deterministic",
+      "k": 2,
+      "trial": 0,
+      "actual_support": 2,
+      "update_seconds": 0.00011906899999303278,
+      "decode_seconds": 0.015469837999717129,
+      "packed_bytes": 640,
+      "degree": 2
+    },
+    {
+      "mode": "direct",
+      "k": 2,
+      "trial": 0,
+      "actual_support": 2,
+      "update_seconds": 9.054500014826772e-05,
+      "decode_seconds": 0.01478462099976241,
+      "packed_bytes": 640,
+      "degree": 2
+    },
+    {
+      "mode": "deterministic",
+      "k": 2,
+      "trial": 1,
+      "actual_support": 2,
+      "update_seconds": 0.0001278719996662403,
+      "decode_seconds": 0.013134449000062887,
+      "packed_bytes": 640,
+      "degree": 2
+    },
+    {
+      "mode": "direct",
+      "k": 2,
+      "trial": 1,
+      "actual_support": 2,
+      "update_seconds": 9.35109997044492e-05,
+      "decode_seconds": 0.04627822800011927,
+      "packed_bytes": 640,
+      "degree": 2
+    },
+    {
+      "mode": "deterministic",
+      "k": 2,
+      "trial": 2,
+      "actual_support": 2,
+      "update_seconds": 0.0001233050002156233,
+      "decode_seconds": 0.03453439700024319,
+      "packed_bytes": 640,
+      "degree": 2
+    },
+    {
+      "mode": "direct",
+      "k": 2,
+      "trial": 2,
+      "actual_support": 2,
+      "update_seconds": 9.137699998973403e-05,
+      "decode_seconds": 0.024517665000075795,
+      "packed_bytes": 640,
+      "degree": 2
+    },
+    {
+      "mode": "deterministic",
+      "k": 4,
+      "trial": 0,
+      "actual_support": 4,
+      "update_seconds": 0.0002832440000020142,
+      "decode_seconds": 0.13367118700034553,
+      "packed_bytes": 1280,
+      "degree": 4
+    },
+    {
+      "mode": "direct",
+      "k": 4,
+      "trial": 0,
+      "actual_support": 4,
+      "update_seconds": 0.0002575250000518281,
+      "decode_seconds": 0.09113767999997435,
+      "packed_bytes": 1280,
+      "degree": 4
+    },
+    {
+      "mode": "deterministic",
+      "k": 4,
+      "trial": 1,
+      "actual_support": 4,
+      "update_seconds": 0.000289572999918164,
+      "decode_seconds": 0.0839553989999331,
+      "packed_bytes": 1280,
+      "degree": 4
+    },
+    {
+      "mode": "direct",
+      "k": 4,
+      "trial": 1,
+      "actual_support": 4,
+      "update_seconds": 0.00025345999983983347,
+      "decode_seconds": 0.09994185599998673,
+      "packed_bytes": 1280,
+      "degree": 4
+    },
+    {
+      "mode": "deterministic",
+      "k": 4,
+      "trial": 2,
+      "actual_support": 4,
+      "update_seconds": 0.00032062999980553286,
+      "decode_seconds": 0.09337115599964818,
+      "packed_bytes": 1280,
+      "degree": 4
+    },
+    {
+      "mode": "direct",
+      "k": 4,
+      "trial": 2,
+      "actual_support": 4,
+      "update_seconds": 0.0002453070001138258,
+      "decode_seconds": 0.0990739809999468,
+      "packed_bytes": 1280,
+      "degree": 4
+    },
+    {
+      "mode": "deterministic",
+      "k": 8,
+      "trial": 0,
+      "actual_support": 8,
+      "update_seconds": 0.0008080410002548888,
+      "decode_seconds": 0.4027550499999961,
+      "packed_bytes": 2560,
+      "degree": 8
+    },
+    {
+      "mode": "direct",
+      "k": 8,
+      "trial": 0,
+      "actual_support": 8,
+      "update_seconds": 0.0009811699997044343,
+      "decode_seconds": 0.5777145430001838,
+      "packed_bytes": 2560,
+      "degree": 8
+    },
+    {
+      "mode": "deterministic",
+      "k": 8,
+      "trial": 1,
+      "actual_support": 8,
+      "update_seconds": 0.0008824319997984276,
+      "decode_seconds": 0.5090000850000251,
+      "packed_bytes": 2560,
+      "degree": 8
+    },
+    {
+      "mode": "direct",
+      "k": 8,
+      "trial": 1,
+      "actual_support": 8,
+      "update_seconds": 0.0007698440003878204,
+      "decode_seconds": 0.3814230689999931,
+      "packed_bytes": 2560,
+      "degree": 8
+    },
+    {
+      "mode": "deterministic",
+      "k": 8,
+      "trial": 2,
+      "actual_support": 8,
+      "update_seconds": 0.0020488799996201124,
+      "decode_seconds": 0.3854151299997284,
+      "packed_bytes": 2560,
+      "degree": 8
+    },
+    {
+      "mode": "direct",
+      "k": 8,
+      "trial": 2,
+      "actual_support": 8,
+      "update_seconds": 0.0008366140000362066,
+      "decode_seconds": 0.35121822400014935,
+      "packed_bytes": 2560,
+      "degree": 8
+    },
+    {
+      "mode": "deterministic",
+      "k": 12,
+      "trial": 0,
+      "actual_support": 12,
+      "update_seconds": 0.0016526059998795972,
+      "decode_seconds": 0.8067276140000104,
+      "packed_bytes": 3840,
+      "degree": 12
+    },
+    {
+      "mode": "direct",
+      "k": 12,
+      "trial": 0,
+      "actual_support": 12,
+      "update_seconds": 0.0015213990000120248,
+      "decode_seconds": 0.866940770000383,
+      "packed_bytes": 3840,
+      "degree": 12
+    },
+    {
+      "mode": "deterministic",
+      "k": 12,
+      "trial": 1,
+      "actual_support": 12,
+      "update_seconds": 0.001646015999995143,
+      "decode_seconds": 0.8801147210001545,
+      "packed_bytes": 3840,
+      "degree": 12
+    },
+    {
+      "mode": "direct",
+      "k": 12,
+      "trial": 1,
+      "actual_support": 12,
+      "update_seconds": 0.0015847139998186321,
+      "decode_seconds": 1.00854060499978,
+      "packed_bytes": 3840,
+      "degree": 12
+    },
+    {
+      "mode": "deterministic",
+      "k": 12,
+      "trial": 2,
+      "actual_support": 12,
+      "update_seconds": 0.0016602470000179892,
+      "decode_seconds": 0.9368610729998181,
+      "packed_bytes": 3840,
+      "degree": 12
+    },
+    {
+      "mode": "direct",
+      "k": 12,
+      "trial": 2,
+      "actual_support": 12,
+      "update_seconds": 0.0015145889997256745,
+      "decode_seconds": 0.9733990390000145,
+      "packed_bytes": 3840,
+      "degree": 12
+    }
+  ],
+  "environment": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "scope": "cut-free 2k linear identifiability; bounded integer output and promised model; inherited root splitting retry cap; measured CPU only; no GPU, gate-level synthesis, independent replication or hardware advantage"
+}

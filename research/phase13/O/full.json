@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "setup_seconds": 0.8620389859997886,
+  "generic_update_seconds": 6.83303577200013,
+  "generic_per_write_seconds": [
+    1.7434500590002244,
+    1.6948297540002386,
+    1.7085314209998614,
+    1.6862185680001858
+  ],
+  "batch_update_seconds": 0.0001936899998327135,
+  "batch_stats": {
+    "recognized_stencils": 1,
+    "residual_raw_events": 0,
+    "generic_dual_evaluations": 0
+  },
+  "decode_seconds": 0.08579753599997275,
+  "baseline13k_update_seconds": 0.0020729289999508183,
+  "baseline13k_decode_seconds": 1.3925695820003057,
+  "packed_register_bytes": 1280,
+  "public_table_residues": 72,
+  "public_table_packed_bytes": 11520,
+  "checks": 5
+}

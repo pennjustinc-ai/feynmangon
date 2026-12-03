@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "address": 124,
+  "setup_seconds": 0.8785643119999804,
+  "reference_seconds": 9.008385646000079,
+  "accelerated_seconds": 2.464914447999945,
+  "speedup": 3.6546443440702654,
+  "checks": 2
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "counts": {
+    "brute_floor_and_restricted_cases": 200,
+    "large_modulus_floor_reference_cases": 20,
+    "targeted_dual_equivalences": 36,
+    "individual_raw_equivalences": 9,
+    "undo_cases": 9,
+    "stencil_batch_equivalences": 9,
+    "mixed_batch_equivalences": 9
+  },
+  "elapsed_seconds": 1.021766058999674
+}

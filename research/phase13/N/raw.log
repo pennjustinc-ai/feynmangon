@@ -1,0 +1,6 @@
+raw write 1 9.37489055199967
+raw write 2 9.27583224099999
+raw write 3 8.905475999999908
+raw write 4 9.158756757999981
+raw recovery 0.07960602899993319 1.4003247290002037
+{'status': 'PASS', 'adversarial_old_cut': True, 'raw_updates': 4, 'deterministic_register_bytes': 1280, 'deterministic_update_seconds': 36.71495555099955, 'deterministic_each_write_seconds': [9.37489055199967, 9.27583224099999, 8.905475999999908, 9.158756757999981], 'deterministic_decode_seconds': 0.07960602899993319, 'baseline_register_bytes': 5120, 'baseline_update_seconds': 0.0021100109997860272, 'baseline_decode_seconds': 1.4003247290002037, 'verification_units': 3, 'elapsed_seconds': 38.19803016900005}

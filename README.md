@@ -2,7 +2,7 @@
 
 **A succinct reversible geometric information architecture**
 
-Experimental research prototype — v0.5.0 research snapshot (through Phase 13M).
+Experimental research prototype — v0.6.0 research snapshot (through Phase 13O).
 
 The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logical vertices and exact 1,268-bit addresses. It investigates reversible cyclic navigation, graph geodesic distance, sparse writable corrections to a procedural information field, multiscale aggregation, and geometric coordinate representations.
 
@@ -16,6 +16,15 @@ The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logi
 - Original CPU and device verification receipts.
 
 The implementation is externally scheduled, not an autonomous reversible CPU. The current sparse memory holds 12 independently writable 32-bit payloads, not a physically allocated cell at each logical address.
+
+## v0.6.0 research supplement — Phases 13N–O
+
+The [research index](research/phase13/INDEX.md) covers Phases 13A–O.
+
+- [13N — Deterministic minimal finite-field observation](research/phase13/N/README.md): exactly 2k linear field syndromes identify every k-sparse coefficient vector over F_p under the stated geometry, block-size and initialization promises, without the random-cut condition of 13M. Weighted orbit-block cancellation and dual weights enable direct monitored raw-field updates. The 2k lower bound holds for linear observers over the full field alphabet, not all nonlinear or bounded-integer models. Generic raw updates are expensive: the conservative operation bound is O(k^5 log N) field operations.
+- [13O — Accelerated deterministic observation](research/phase13/O/README.md): preserves the same exact map, reducing the conservative generic raw-update bound to O(k^4 log N) field operations by factorizing the Euclidean recurrence, caching public constants and sharing coordinate evaluations. The optional complete-batch stencil recognition path avoids generic dual evaluation for matching patterns. It needs buffered events and is not a general unbuffered-write acceleration. The mutable sketch is still 2k field residues, not 2k total working registers.
+
+Both original archives and receipts are preserved. All archive SHA-256 checks passed and all five C++ components compiled locally. Original receipts report PASS (13N: 28,272 heterogeneous verification units; 13O: 301). Phase 13O's four verification stages were freshly reproduced, including both matched single-write checks and the full raw-stencil experiment. Phase 13N's fresh core and raw-stencil reruns both completed successfully; the combined receipt reproduced all 28,272 verification units with identical category counts. See [v0.6.0 release notes](docs/release-v0.6.0.md) for reproducibility, comparison boundaries and limitations.
 
 ## v0.5.0 research supplement — Phase 13M
 

@@ -1,0 +1,323 @@
+{
+  "status": "PASS_CORE",
+  "counts": {
+    "weighted_floor_cases": 1000,
+    "restricted_power_cases": 1000,
+    "accelerator_reference_cases": 30,
+    "small_dual_coordinates": 12990,
+    "address_weight_coordinates": 12990,
+    "small_dense_raw_recoveries": 45,
+    "raw_undo_cases": 45,
+    "prime_certificate": 1,
+    "full_address_weight_cases": 95,
+    "adversarial_cut_trials": 5,
+    "full_exact_undo_cases": 30,
+    "full_deterministic_recovery_cases": 15,
+    "full_direct_recovery_cases": 15,
+    "full_dual_cases": 8
+  },
+  "runs": [
+    {
+      "mode": "deterministic",
+      "k": 1,
+      "trial": 0,
+      "actual_support": 1,
+      "update_seconds": 6.0491000112961046e-05,
+      "decode_seconds": 4.387599983601831e-05,
+      "packed_bytes": 320,
+      "degree": 1
+    },
+    {
+      "mode": "direct",
+      "k": 1,
+      "trial": 0,
+      "actual_support": 1,
+      "update_seconds": 3.8687999676767504e-05,
+      "decode_seconds": 3.177700000378536e-05,
+      "packed_bytes": 320,
+      "degree": 1
+    },
+    {
+      "mode": "deterministic",
+      "k": 1,
+      "trial": 1,
+      "actual_support": 1,
+      "update_seconds": 7.91689999459777e-05,
+      "decode_seconds": 3.712600027938606e-05,
+      "packed_bytes": 320,
+      "degree": 1
+    },
+    {
+      "mode": "direct",
+      "k": 1,
+      "trial": 1,
+      "actual_support": 1,
+      "update_seconds": 3.5774000025412533e-05,
+      "decode_seconds": 2.561899964348413e-05,
+      "packed_bytes": 320,
+      "degree": 1
+    },
+    {
+      "mode": "deterministic",
+      "k": 1,
+      "trial": 2,
+      "actual_support": 1,
+      "update_seconds": 5.66039998375345e-05,
+      "decode_seconds": 3.754599993044394e-05,
+      "packed_bytes": 320,
+      "degree": 1
+    },
+    {
+      "mode": "direct",
+      "k": 1,
+      "trial": 2,
+      "actual_support": 1,
+      "update_seconds": 3.687599974000477e-05,
+      "decode_seconds": 2.8332000056252582e-05,
+      "packed_bytes": 320,
+      "degree": 1
+    },
+    {
+      "mode": "deterministic",
+      "k": 2,
+      "trial": 0,
+      "actual_support": 2,
+      "update_seconds": 0.00011906899999303278,
+      "decode_seconds": 0.015469837999717129,
+      "packed_bytes": 640,
+      "degree": 2
+    },
+    {
+      "mode": "direct",
+      "k": 2,
+      "trial": 0,
+      "actual_support": 2,
+      "update_seconds": 9.054500014826772e-05,
+      "decode_seconds": 0.01478462099976241,
+      "packed_bytes": 640,
+      "degree": 2
+    },
+    {
+      "mode": "deterministic",
+      "k": 2,
+      "trial": 1,
+      "actual_support": 2,
+      "update_seconds": 0.0001278719996662403,
+      "decode_seconds": 0.013134449000062887,
+      "packed_bytes": 640,
+      "degree": 2
+    },
+    {
+      "mode": "direct",
+      "k": 2,
+      "trial": 1,
+      "actual_support": 2,
+      "update_seconds": 9.35109997044492e-05,
+      "decode_seconds": 0.04627822800011927,
+      "packed_bytes": 640,
+      "degree": 2
+    },
+    {
+      "mode": "deterministic",
+      "k": 2,
+      "trial": 2,
+      "actual_support": 2,
+      "update_seconds": 0.0001233050002156233,
+      "decode_seconds": 0.03453439700024319,
+      "packed_bytes": 640,
+      "degree": 2
+    },
+    {
+      "mode": "direct",
+      "k": 2,
+      "trial": 2,
+      "actual_support": 2,
+      "update_seconds": 9.137699998973403e-05,
+      "decode_seconds": 0.024517665000075795,
+      "packed_bytes": 640,
+      "degree": 2
+    },
+    {
+      "mode": "deterministic",
+      "k": 4,
+      "trial": 0,
+      "actual_support": 4,
+      "update_seconds": 0.0002832440000020142,
+      "decode_seconds": 0.13367118700034553,
+      "packed_bytes": 1280,
+      "degree": 4
+    },
+    {
+      "mode": "direct",
+      "k": 4,
+      "trial": 0,
+      "actual_support": 4,
+      "update_seconds": 0.0002575250000518281,
+      "decode_seconds": 0.09113767999997435,
+      "packed_bytes": 1280,
+      "degree": 4
+    },
+    {
+      "mode": "deterministic",
+      "k": 4,
+      "trial": 1,
+      "actual_support": 4,
+      "update_seconds": 0.000289572999918164,
+      "decode_seconds": 0.0839553989999331,
+      "packed_bytes": 1280,
+      "degree": 4
+    },
+    {
+      "mode": "direct",
+      "k": 4,
+      "trial": 1,
+      "actual_support": 4,
+      "update_seconds": 0.00025345999983983347,
+      "decode_seconds": 0.09994185599998673,
+      "packed_bytes": 1280,
+      "degree": 4
+    },
+    {
+      "mode": "deterministic",
+      "k": 4,
+      "trial": 2,
+      "actual_support": 4,
+      "update_seconds": 0.00032062999980553286,
+      "decode_seconds": 0.09337115599964818,
+      "packed_bytes": 1280,
+      "degree": 4
+    },
+    {
+      "mode": "direct",
+      "k": 4,
+      "trial": 2,
+      "actual_support": 4,
+      "update_seconds": 0.0002453070001138258,
+      "decode_seconds": 0.0990739809999468,
+      "packed_bytes": 1280,
+      "degree": 4
+    },
+    {
+      "mode": "deterministic",
+      "k": 8,
+      "trial": 0,
+      "actual_support": 8,
+      "update_seconds": 0.0008080410002548888,
+      "decode_seconds": 0.4027550499999961,
+      "packed_bytes": 2560,
+      "degree": 8
+    },
+    {
+      "mode": "direct",
+      "k": 8,
+      "trial": 0,
+      "actual_support": 8,
+      "update_seconds": 0.0009811699997044343,
+      "decode_seconds": 0.5777145430001838,
+      "packed_bytes": 2560,
+      "degree": 8
+    },
+    {
+      "mode": "deterministic",
+      "k": 8,
+      "trial": 1,
+      "actual_support": 8,
+      "update_seconds": 0.0008824319997984276,
+      "decode_seconds": 0.5090000850000251,
+      "packed_bytes": 2560,
+      "degree": 8
+    },
+    {
+      "mode": "direct",
+      "k": 8,
+      "trial": 1,
+      "actual_support": 8,
+      "update_seconds": 0.0007698440003878204,
+      "decode_seconds": 0.3814230689999931,
+      "packed_bytes": 2560,
+      "degree": 8
+    },
+    {
+      "mode": "deterministic",
+      "k": 8,
+      "trial": 2,
+      "actual_support": 8,
+      "update_seconds": 0.0020488799996201124,
+      "decode_seconds": 0.3854151299997284,
+      "packed_bytes": 2560,
+      "degree": 8
+    },
+    {
+      "mode": "direct",
+      "k": 8,
+      "trial": 2,
+      "actual_support": 8,
+      "update_seconds": 0.0008366140000362066,
+      "decode_seconds": 0.35121822400014935,
+      "packed_bytes": 2560,
+      "degree": 8
+    },
+    {
+      "mode": "deterministic",
+      "k": 12,
+      "trial": 0,
+      "actual_support": 12,
+      "update_seconds": 0.0016526059998795972,
+      "decode_seconds": 0.8067276140000104,
+      "packed_bytes": 3840,
+      "degree": 12
+    },
+    {
+      "mode": "direct",
+      "k": 12,
+      "trial": 0,
+      "actual_support": 12,
+      "update_seconds": 0.0015213990000120248,
+      "decode_seconds": 0.866940770000383,
+      "packed_bytes": 3840,
+      "degree": 12
+    },
+    {
+      "mode": "deterministic",
+      "k": 12,
+      "trial": 1,
+      "actual_support": 12,
+      "update_seconds": 0.001646015999995143,
+      "decode_seconds": 0.8801147210001545,
+      "packed_bytes": 3840,
+      "degree": 12
+    },
+    {
+      "mode": "direct",
+      "k": 12,
+      "trial": 1,
+      "actual_support": 12,
+      "update_seconds": 0.0015847139998186321,
+      "decode_seconds": 1.00854060499978,
+      "packed_bytes": 3840,
+      "degree": 12
+    },
+    {
+      "mode": "deterministic",
+      "k": 12,
+      "trial": 2,
+      "actual_support": 12,
+      "update_seconds": 0.0016602470000179892,
+      "decode_seconds": 0.9368610729998181,
+      "packed_bytes": 3840,
+      "degree": 12
+    },
+    {
+      "mode": "direct",
+      "k": 12,
+      "trial": 2,
+      "actual_support": 12,
+      "update_seconds": 0.0015145889997256745,
+      "decode_seconds": 0.9733990390000145,
+      "packed_bytes": 3840,
+      "degree": 12
+    }
+  ],
+  "elapsed_seconds": 66.75732259400002,
+  "scope": "exact cut-free 2k linear measurement theorem; roots solver retry cap; tests use CPU, no physical/gate advantage"
+}
