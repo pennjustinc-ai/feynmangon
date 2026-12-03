@@ -1,4 +1,4 @@
-# Feynmangon research index — Phases 13A–J
+# Feynmangon research index — Phases 13A–L
 
 Self-contained research snapshots, using Python 3.10+ standard library. Historical phase READMEs are preserved verbatim; their statements about the then-public v0.1.0 describe the original development context, not the current repository status.
 
@@ -14,9 +14,11 @@ Self-contained research snapshots, using Python 3.10+ standard library. Historic
 | [13H](H/README.md) | Exact synthesis minima and absolute coefficients |
 | [13I](I/README.md) | Exact regional sparse recovery |
 | [13J](J/README.md) | Algebraic recovery and modular measurements |
+| [13K](K/README.md) | Streaming algebraic observation |
+| [13L](L/README.md) | Spectral observation and precision barriers |
 
 ## Reproducibility
 
-Run `python verify.py` (without -O) inside a copy of each phase directory. Verifiers regenerate receipt.json; do not overwrite the archived original when checking its integrity. From this directory run `sha256sum -c SHA256SUMS` for the original A–F supplement and `sha256sum -c SHA256SUMS-G-J` for the new G–J files. A–F publication audit: A/B/D/E passed, C/F timed out. Fresh G/H/I/J reruns all passed. These are internal checks, not independent replication.
+Run `python verify.py` (without -O) inside a copy of each phase directory. Verifiers regenerate receipt.json; do not overwrite the archived original when checking its integrity. From this directory run `sha256sum -c SHA256SUMS` for the original A–F supplement and `sha256sum -c SHA256SUMS-G-J` for the new G–J files. A–F publication audit: A/B/D/E passed, C/F timed out. Fresh G/H/I/J reruns all passed. K/L archive manifests passed and both C++ solvers compiled. Fresh K rerun reached 20/24 matched decodes before timeout; the archived full receipt is PASS. Fresh L reproduced PASS_WITH_LIMITATION (136 successful units and two generic raw-stencil decoder failures). Check new archives with `sha256sum -c SHA256SUMS-K-L`. These are internal checks, not independent replication.
 
-The new algorithms are CPU-based and do not modify the earlier reversible GPU implementation. See [release notes](../../docs/release-v0.3.0.md) for scope and limitations.
+The new algorithms are CPU-based and do not modify the earlier reversible GPU implementation. See [release notes](../../docs/release-v0.4.0.md) for scope and limitations.

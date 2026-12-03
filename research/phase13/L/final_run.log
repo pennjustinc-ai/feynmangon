@@ -1,0 +1,30 @@
+small {'small_eigenvalue_enclosures': 48, 'small_raw_stream_recovery': 12, 'small_register_equivalence': 48}
+stencil 0 False 0.8294089930000155
+stencil 1 False 0.7370958920000703
+structured 1 0 0.0128 0.011 0.0066
+structured 1 1 0.0133 0.0151 0.008
+structured 2 0 0.0807 0.039 0.0497
+structured 2 1 0.0795 0.0394 0.0493
+structured 4 0 0.4528 0.1903 0.6188
+structured 4 1 0.4547 0.1838 0.8055
+{
+  "status": "PASS_WITH_LIMITATION",
+  "counts": {
+    "small_eigenvalue_enclosures": 48,
+    "small_raw_stream_recovery": 12,
+    "small_register_equivalence": 48,
+    "full_raw_stencil_candidate_certificates": 2,
+    "full_raw_stencil_decoder_failure": 2,
+    "full_raw_stencil_specialized_recovery": 2,
+    "full_raw_stencil_phase13K_control": 2,
+    "exact_register_undo": 8,
+    "full_structured_spectral_recovery": 6,
+    "full_conventional_control": 6,
+    "adjacent_full_width_recovery": 1,
+    "nullspace_first_moment_obstruction": 1
+  },
+  "total_verification_units": 136,
+  "elapsed_seconds": 13.311017067000193,
+  "prior_attempt": "Initial k=8 verification timed out; excluded from final rerun and no k=8 performance claim.",
+  "scope": "Numerical candidate solver + interval-checked fixed-point candidate certificates. Failed candidates counted separately. Synthetic monitored updates only. No hardware experiment."
+}

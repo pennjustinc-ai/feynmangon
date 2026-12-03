@@ -2,7 +2,7 @@
 
 **A succinct reversible geometric information architecture**
 
-Experimental research prototype — v0.3.0 research snapshot (through Phase 13J).
+Experimental research prototype — v0.4.0 research snapshot (through Phase 13L).
 
 The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logical vertices and exact 1,268-bit addresses. It investigates reversible cyclic navigation, graph geodesic distance, sparse writable corrections to a procedural information field, multiscale aggregation, and geometric coordinate representations.
 
@@ -16,6 +16,15 @@ The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logi
 - Original CPU and device verification receipts.
 
 The implementation is externally scheduled, not an autonomous reversible CPU. The current sparse memory holds 12 independently writable 32-bit payloads, not a physically allocated cell at each logical address.
+
+## v0.4.0 research supplement — Phases 13K–L
+
+The [research index](research/phase13/INDEX.md) now covers Phases 13A–L.
+
+- [13K — Streaming algebraic observation](research/phase13/K/README.md): direct polynomial moments of native fields at all eight scales, and an exact finite-field sketch maintained from monitored additive coefficient or raw field writes. Under the stated sparsity, initialization and bounded-integer promises, 8k residues suffice for recovery, with O(k) field operations per write and no recovery-time point queries. The conventional direct coefficient sketch is faster and smaller when coefficient writes are available.
+- [13L — Spectral observation and precision barriers](research/phase13/L/README.md): 2k exact complex Fourier measurements determine promised sparse coefficients; finite-precision candidate certificates and a low-frequency precision obstruction quantify the cost. Fewer measurements do not imply fewer bits. The generic numerical decoder failed both full-width raw stencil cases; a structure-aware fallback recovered both. The original k=8 attempt timed out.
+
+Original source and receipts are preserved. Both archive manifests passed; both C++ root solvers compiled locally. A fresh 13K run passed preliminary checks and 20 of 24 matched decodes before the local timeout; its original full PASS receipt combines two invocations. A fresh 13L run reproduced PASS_WITH_LIMITATION (136 successful heterogeneous verification units and two general-decoder failures). These are monitored-update CPU experiments, not physical sensors or efficient initialization of arbitrary unknown fields. No new gate-level or hardware speed advantage is claimed. See [v0.4.0 release notes](docs/release-v0.4.0.md).
 
 ## v0.3.0 research supplement — Phases 13G–J
 

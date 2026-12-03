@@ -1,0 +1,9 @@
+small {'small_eigenvalue_enclosures': 48, 'small_raw_stream_recovery': 12, 'small_register_equivalence': 48}
+stencil 0 False 0.7584546299999602
+stencil 1 False 0.7482375609999963
+structured 1 0 0.0122 0.0107 0.0073
+structured 1 1 0.0127 0.011 0.0062
+structured 2 0 0.0814 0.0375 0.0485
+structured 2 1 0.0755 0.0379 0.048
+structured 4 0 0.4678 0.1991 0.6508
+structured 4 1 0.5266 0.1953 0.7456

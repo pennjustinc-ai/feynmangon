@@ -1,0 +1,60 @@
+# Feynmangon Phase 13K — Streaming algebraic observation
+
+Experimental extension, not merged into public v0.1.0. The exact 1268-bit N is copied from the published `circuits/phase1.py` at tag v0.1.0 (https://github.com/pennjustinc-ai/feynmangon/blob/v0.1.0/circuits/phase1.py). This package is self-contained and does not need Aquarius. Python 3.10+; C++ compiler and GMP development headers/libraries for polynomial root splitting. From this directory:
+
+```
+g++ -O3 roots.cpp -lgmpxx -lgmp -o roots
+python verify.py
+python benchmark_raw.py
+```
+
+Use Python without `-O`. The original verification invocation was interrupted by execution timeout; a checkpoint contained completed tests and 22 of the 24 matched decodes. The final matched pair was run separately using the explicit seed 131112; the receipt combines both runs. A full invocation runs all tests, including that same seeded final pair. If interrupted at exactly 22 matched decodes, `python verify.py --resume-final` consumes `checkpoint.json` and finishes the remaining pair. The archived receipt records `final_invocation_seconds`, not a total verification runtime. The checkpoint is an intermediate execution file, not needed for a fresh run. No executable binary is distributed.
+
+## 1. Direct raw polynomial moments
+
+For n>=3, q a positive integer, M>=2, canonical origin a, and D(i,a)=min((i-a) mod n,(a-i) mod n), define f(i)=floor(D(i,a)/q) mod M. Let m=floor(n/(2q)), t=floor(m/M), and T shift one coordinate forward. The first difference J=(1-T)f is
+
+    J = sum_{j=1}^m (delta_(a+jq) - delta_(a+1-jq))
+        - M sum_{j=1}^t (delta_(a+jMq) - delta_(a+1-jMq)).
+
+Addresses are cyclic; this identity holds on both even and odd cycles. Each progression spans less than n, so it can be split into at most two ordinary progressions by cutting at wraparound. No jump train needs to be expanded. For S_j(X)=sum_{0<=i<X} i^j, with 0^0=1, telescoping gives
+
+    S_j(X) = [X^(j+1) - sum_{r=0}^{j-1} binom(j+1,r) S_r(X)]/(j+1).
+
+For a progression x+bt, 0<=t<L, the moment of order j is sum_{r=0}^j binom(j,r) x^(j-r)b^r S_r(L). Both are polynomial identities over Q, and over F_p when required small denominators are invertible. Summation by parts (write f(i)=f(n-1)+sum_{r=0}^i J(r)) gives
+
+    R_j = sum_i f(i)i^j = f(n-1) S_j(n) - sum_r J(r) S_j(r),
+
+because sum J=0. Calculate all jump moments through order d+1 analytically; substitute the power-sum polynomials into the final expression. `raw_moments` implements this for j=0..d, in O(d^3) field operations (a conservative bound for the explicit polynomial construction), with a fixed number of progression segments. No loop over n or m. Bit cost depends on operand length and modular arithmetic. This implementation computes residues mod p, not arbitrary unbounded integer outputs. The same method computes moments of known finite linear combinations by linearity. It cannot compute unknown-field moments from raw point samples without the cost of acquiring information. Full-width tests exercise all eight scales (0,32,256,512,768,1024,1200,1236); degree 95 timings are for the coarsest scale only. Small cycles also test word wraps with several moduli. The exact generator specification, not physical observation, is used in this algorithm.
+
+## 2. Write-coupled signed measurement state
+
+Let p=2^1279-1, a known Mersenne prime with p>N. The suite independently verifies its Lucas-Lehmer certificate (and primality of exponent 1279 by trial division). Work over F_p. At coarsest q=2^1236, m=floor(N/(2q))<M, A=mq, B=1-(m+1)q. The inherited telescoping identity is
+
+    (1-T)(1-T^q)f = T^q (1-T^A)(1-T^B) delta_0.
+
+For y=f*c and h=(1-T)(1-T^q)y, a coefficient update c(a)+=w adds four signed impulses to h at a+q, a+q+A, a+q+B, a+q+A+B (signs +,-,-,+). Maintain exactly 8k registers
+
+    S_j = sum_i h(i) i^j mod p,  0<=j<8k.
+
+For each signed impulse (x,v), update S_j+=v*x^j mod p; powers are generated successively. Four impulses and 8k registers cost O(k) field operations per write. Updates can be undone by negating w, given the write delta. The observer stores only those registers and public parameters; no sparse dictionary, event log, or hidden copy of coefficients. The sketch begins at zero or must be correctly initialized. It can accept additive integer coefficients, or rational coefficients after an external common-denominator integer scaling if bounded scaled values are promised (the latter is not tested). It does not implement arbitrary XOR writes to the published 12-slot memory. Only additive changes are covered. The final c must have at most k nonzero entries and signed magnitudes <=C<p/2; intermediate writes may cancel. The test uses C=100. If the promise fails, finite-field aliasing and off-model inputs are not generally detected. Register update maps are logically reversible when the delta is retained; no claim of erasure-free physical computation or gate-level reversibility.
+
+A second update interface consumes raw field changes y(i)+=w, not synthesis coefficient updates. Linearity gives four impulses to h at i, i+1, i+q, i+q+1 with signs +,-,-,+. Thus precisely the same sketch can be maintained from a complete raw field update stream without any coefficient descriptor. This closes the observer/decoder separation under that access model. It does not supply an efficient initialization for a pre-existing arbitrary field. A dense geometric write described by raw point changes alone may entail N events. The efficient structured write interface instead consumes the translated generator and its weight when that write occurs. The raw point interface is tested on complete enumerated fields at small sizes, and on two genuinely four-point full-width stencil targets. Neither interface makes the N logical vertices into physical independently writable storage.
+
+## 3. Fixed-prime signed recovery
+
+The transformed h has at most s=4k nonzero coordinates over F_p. The first 2s signed moments of an s-sparse sequence determine its locator polynomial by the ordinary Prony/Hankel argument: the s-by-s Hankel matrix factors into a Vandermonde, diagonal nonzero amplitudes, and the transposed Vandermonde. It is nonsingular since p>N makes addresses distinct in F_p. Berlekamp-Massey recovers the minimal recurrence from the 8k provided moments (including the zero case). The monic polynomial has roots at the occupied addresses. `roots.cpp` uses randomized finite-field splitting: choose a random polynomial of degree below the factor degree, raise it to (p-1)/2 modulo the factor and split by gcd with the result minus one. Evaluation at distinct roots is an invertible Vandermonde map; random values therefore yield a split with positive probability for degree >=2. Repeat recursively. This is a standard randomized factorization technique; the implementation uses a fixed random seed for reproducibility and a finite retry cap, so it is not a deterministic worst-case running-time guarantee. The decoder checks all resulting roots, reconstructs weights via Lagrange interpolation, and checks every original moment.
+
+Undo the q shift and solve (1-T^A)u=T^-q h then (1-T^B)c=u. For a cyclic difference on an orbit of length J, solutions differ by an orbit constant. If the true vector has fewer than J/2 nonzero entries, zero is the unique strict majority value. Sort nonzero jump positions by orbit index; their prefix sums define constant intervals. Find their length-weighted majority and subtract it, expanding only nonzero intervals. This works over F_p as well as Q. Since gcd(N,A)=1280, gcd(N,B)=5 and ||u||_0<=2k, the sufficient inherited promise is 4k<N/1280 (plus 2k<N/5, implied here). Centered residue conversion then recovers the exact bounded integer coefficients. No point observations are needed. A large signed h value may wrap modulo p; this does not invalidate finite-field recovery of a bounded c. This is a theorem under the stated model, not a guarantee for arbitrary data or all eight-scale mixtures.
+
+Payload is 8k*1279 bits ideally, or 8k*160 bytes with byte-aligned fixed-width registers. At k=12 this is 96 residues, 122,784 bits, 15,360 bytes in the tested serialization. Public parameters, overhead, update messages and intermediate decoding memory are excluded. The decoder is given only the serialized state, public parameters, sparsity and amplitude promises; the verifier retains ground truth separately. There is no adaptive prime selection or address collision, although finite-field polynomial root splitting still has variable cost. This advances the bounded-precision signed measurement route of Phase 13J, rather than its nonlinear support-count route.
+
+## 4. Matched conventional baseline and limits
+
+When coefficient writes are available, a conventional direct turnstile sketch maintains C_j=sum_i c(i)i^j mod p, 0<=j<2k. It needs 2k residues, one power progression per write, and a degree-k rather than degree-4k locator. Both decoders use the same root-finding implementation; the direct method avoids geometric integration. Two matched trials for each k in {0,1,2,4,8,12}: random and stencil-overlapping addresses, integer weights, 8 extra writes and their cancellation (16 extra events), exact undo, and recovery from byte serialization. At k=12, median update totals were about 44.52 ms geometric versus 2.88 ms direct (28 writes), decode 12.115 s versus 0.901 s. The direct sketch uses one-quarter the packed register space (3840 bytes). The geometric layer's distinctive functionality is observing raw field changes without the coefficient map; the direct sketch cannot be updated from arbitrary raw field changes without further information. The comparison is against an implemented conventional sparse moment baseline, not a survey of best algorithms. If explicit sparse coefficients are already known and can simply be retained, a sparse dictionary may be cheaper still. The sketch is not universal compression; arbitrary integer magnitudes and supports violate its assumptions.
+
+The earlier point-only lower bound remains decisive. A translated four-point stencil synthesized by four top-scale translates differs from zero at just four points; each point observation can rule out at most four possible translated witnesses on a zero transcript. Guaranteed deterministic detection needs at least ceil(N/4) queries for that class. This phase changes access from point queries to monitored writes; it does not evade the lower bound. A practical independent aggregate sensor and the cost of obtaining an unknown initial sketch remain open. No physical advantage, new GPU execution, independent replication, or priority claim. Standard antecedents include power sums, Prony/finite-field syndromes, Berlekamp-Massey, randomized finite-field splitting, and streaming linear sketches. See https://www.mersenne.org/primes/ and https://flintlib.org/doc/algorithms/multivariate/sparse-interpolation.html for background.
+
+## 5. Verification
+
+`receipt.json` records 5603 heterogeneous verification units, including 5184 brute-force small moment coordinates, 24 full-width zeroth-moment checks, 216 reflection identities, 64 full-width raw-to-filtered moment coordinates, 32 dense raw stream equivalences, 32 dense raw stream decodes, 2 full-width raw stencil decodes, 24 exact undo checks, 12 geometric and 12 direct matched full-width decodes, and 1 prime certificate. The counts describe checks and trials, not independent statistical experiments. Full-width root and weight certificates are explicitly verified; no full-width dense vector is enumerated. Timings include Python and root subprocess launches, exclude compilation, observer creation and serialization, and measure only the chosen CPU implementation. The separate raw-moment benchmark uses three runs per degree, origin floor(N/3). These are illustrative, not statistically robust or comparable to previous hardware timings. The research package contains source and receipts only. Prior phases' outstanding dense-residual coefficient extraction, all-scale sparse recovery, noise robustness and reversible gate synthesis remain open.
