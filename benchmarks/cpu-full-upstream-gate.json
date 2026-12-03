@@ -1,0 +1,19 @@
+{
+  "profile": "full",
+  "backend": "upstream-gate",
+  "gate_blob": "72ff627f4968be8f33c7c5806cadc918f4ba3172",
+  "codec_blob": null,
+  "checkpoint_checks": 15,
+  "gates_forward_reverse": 24990080,
+  "rails": 1230260,
+  "initial_sha256": "6382b37ce851a0cf99f9a8924659a5e3f12f39b3ea7c13f9f8a8bebb706540c2",
+  "forward_sha256": "e42179a738722e2c91d4a94876c4cc99ba4629cb1bcd27848cda8472e1364bd2",
+  "restored_sha256": "6382b37ce851a0cf99f9a8924659a5e3f12f39b3ea7c13f9f8a8bebb706540c2",
+  "coordinate_bytes": null,
+  "coordinate_initial_sha256": null,
+  "coordinate_restored_sha256": null,
+  "codec_encodes": 0,
+  "codec_decodes": 0,
+  "forward_ms": 572.955955,
+  "total_ms": 1097.479665
+}

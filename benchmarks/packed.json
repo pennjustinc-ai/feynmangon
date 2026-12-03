@@ -2,6 +2,7 @@
   "status": "PASS",
   "profile": "full",
   "benchmark_version": "phase12-v1",
+  "mode": "packed",
   "adapter": {
     "vendor": "apple",
     "architecture": "metal-3",
@@ -11,6 +12,8 @@
   },
   "rails": 1230260,
   "words": 38446,
+  "active_state_bytes": 153784,
+  "coordinate_buffer_bytes": 0,
   "gate_calls": 24990080,
   "forward_checkpoints": 15,
   "forward_parts": 21,
@@ -18,14 +21,11 @@
   "initial_sha256": "6382b37ce851a0cf99f9a8924659a5e3f12f39b3ea7c13f9f8a8bebb706540c2",
   "forward_sha256": "e42179a738722e2c91d4a94876c4cc99ba4629cb1bcd27848cda8472e1364bd2",
   "restored_sha256": "6382b37ce851a0cf99f9a8924659a5e3f12f39b3ea7c13f9f8a8bebb706540c2",
-  "codec_or_gate_errors": 0,
-  "scope": "matched serial WebGPU trace; wall time includes host verification and file reads; submit/wait includes host overhead; no energy measurement",
-  "mode": "packed",
-  "active_state_bytes": 153784,
-  "coordinate_buffer_bytes": 0,
   "initial_active_state_sha256": "f7116df0a0ac33635876e648ff90fde996f66372bdb86d55ab25072500e7dc5f",
   "restored_active_state_sha256": "f7116df0a0ac33635876e648ff90fde996f66372bdb86d55ab25072500e7dc5f",
   "forward_ms": 10563.899999976158,
   "total_ms": 21102.79999998212,
-  "submit_wait_ms": 16102.899999946356
+  "submit_wait_ms": 16102.899999946356,
+  "codec_or_gate_errors": 0,
+  "scope": "matched serial WebGPU trace; wall time includes host verification and file reads; submit/wait includes host overhead; no energy measurement"
 }

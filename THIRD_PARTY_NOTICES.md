@@ -1,5 +1,7 @@
 # Third-party attribution
 
-Aquarius (https://github.com/aquariuslab/aquarius), archive commit bfe8082066f6aed714e7715eb95d3127c5ddd4fe, provides the controlled-swap and coordinate-codec implementation used by the integration experiments.
+Aquarius (https://github.com/aquariuslab/aquarius), tested archive revision bfe8082066f6aed714e7715eb95d3127c5ddd4fe, provides the controlled-swap and coordinate-codec implementation used by the integration experiments.
 
-Upstream LICENSE.md distinguishes MIT-licensed TypeScript and Python source files from paper, figures, scenes and mathematical data (CC BY 4.0). The initial repository does not bundle upstream source or data. Any subsequent import of third-party material must retain applicable notices and verify the license of each shader and fixture. The original Feynmangon code license is not yet selected.
+Upstream [LICENSE.md](https://github.com/aquariuslab/aquarius/blob/bfe8082066f6aed714e7715eb95d3127c5ddd4fe/LICENSE.md) distinguishes MIT-licensed TypeScript and Python source files from paper, figures, scenes and mathematical data (CC BY 4.0). This repository does not vendor upstream source, shader or fixture data. The browser build uses the user's local copy of the pinned upstream files. The HTML template preserves the upstream MIT notice present in the tested experimental build; that notice alone does not establish the license of upstream WGSL or other assets. Confirm the applicable terms before distributing the generated combined HTML or fixtures. Upstream attribution must be preserved.
+
+The original Feynmangon code license remains pending owner approval.

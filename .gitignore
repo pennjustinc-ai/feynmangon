@@ -4,4 +4,14 @@ __pycache__/
 *.dylib
 trace_full/
 trace_smoke/
+circuits/receipt.json
+circuits/translate.json
+circuits/distance.json
+circuits/read.json
+circuits/exchange.json
+circuits/free.json
+circuits/generator.json
+circuits/overlay.json
+/receipt_*.json
+/feynmangon_matched_benchmark.html
 .DS_Store

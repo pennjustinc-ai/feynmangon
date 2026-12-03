@@ -1,12 +1,27 @@
-# Matched WebGPU comparison
+# Experimental receipts
 
-Two user-supplied receipts from the same Apple Metal 3 adapter, using the same externally scheduled Fredkin trace (24,990,080 calls, 15 forward checkpoints). Both modes reported PASS and matched initial, forward and restored logical hashes.
+These are the original archived JSON files, transferred with byte-for-byte Git blob checks.
 
-- packed.json: packed integer reference representation.
-- coordinate.json: Aquarius Pass H three-coordinate profile, custom serial adapter.
+| Receipt | Experiment |
+| --- | --- |
+| device-increment.json | 35,482 device-side gates, boundary increment and reversal |
+| device-smoke.json | 776,748 gates, MOVE/DIST/GEN and reversal |
+| device-full.json | 24,990,080 gates, 15-instruction full coordinate program |
+| packed.json | Phase 12 matched packed-integer full workload |
+| coordinate.json | Phase 12 matched coordinate full workload |
+| cpu-full-upstream-gate.json | Upstream Fredkin function, full trace |
+| cpu-full-pass-d.json | Upstream Pass D CPU coordinate trace |
+| cpu-full-pass-h.json | Upstream Pass H CPU coordinate trace |
+| cpu-smoke-pass-d.json | Pass D smoke trace |
+| cpu-smoke-pass-h.json | Pass H smoke trace |
+| cpu-address-memory.json | Upstream ParticleMemory write/undo experiment |
 
-Packed: 21.1028 s, 153784 active bytes.
-Coordinate: 46.5567 s, 615136 active bytes.
-The coordinate representation was slower and consumed more active state memory in this workload. These are single-run wall times including host verification/file reads. No claim of GPU kernel-only speed, general-purpose advantage, physical energy, or thermodynamic reversibility.
+The five device receipts were supplied by the repository owner and report a non-fallback Apple Metal 3 WebGPU adapter. The full receipts share exact logical hashes with the regenerated reference. Original active-state hashes match restored hashes in each mode. These are experimental receipts, not independently signed hardware attestations.
 
-The full trace generator and browser laboratory are in the separate staging package pending repository import. These receipts are evidence of reported execution, not independent attestation.
+## Matched comparison
+
+Packed: 21.1028 s, 153784 active bytes. Coordinate: 46.5567 s, 615136 active bytes. Both reported zero errors and 15/15 forward instruction checks. Coordinate mode was approximately 2.21x slower and required 4x active state storage. The timings include host verification and file reads, and active state does not include all device or host allocations. One run per mode; no isolated GPU kernel or energy measurement.
+
+CPU Pass D and Pass H use different profiles and were run concurrently. Do not treat those timings as a controlled comparison with the GPU experiments.
+
+Reproduction: see ../docs/reproduction.md.

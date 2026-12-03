@@ -1,0 +1,26 @@
+[
+  {
+    "family": "pass_d",
+    "address_roundtrips": 262,
+    "direct_word_roundtrips": 10480,
+    "native_memory_write_undo_cycles": 262,
+    "native_word_writes": 10480,
+    "reported_retained_ancilla_bits": "0",
+    "reported_discarded_bits": "0",
+    "native_memory_mode": "coordinate",
+    "allocated_particles": 128,
+    "logical_state_only_restored": true
+  },
+  {
+    "family": "pass_h",
+    "address_roundtrips": 262,
+    "direct_word_roundtrips": 10480,
+    "native_memory_write_undo_cycles": 262,
+    "native_word_writes": 10480,
+    "reported_retained_ancilla_bits": "0",
+    "reported_discarded_bits": "0",
+    "native_memory_mode": "coordinate",
+    "allocated_particles": 64,
+    "logical_state_only_restored": true
+  }
+]

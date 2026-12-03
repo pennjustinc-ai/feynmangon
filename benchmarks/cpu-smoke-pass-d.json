@@ -1,0 +1,19 @@
+{
+  "profile": "smoke",
+  "backend": "pass-d",
+  "gate_blob": "72ff627f4968be8f33c7c5806cadc918f4ba3172",
+  "codec_blob": "c06c60ddf861c48f498005db2907321b59646447",
+  "checkpoint_checks": 3,
+  "gates_forward_reverse": 776748,
+  "rails": 110940,
+  "initial_sha256": "c35534eaebbbf0b767a6b55738905c2c7190c0928b2b7a3d024e84c445df8913",
+  "forward_sha256": "866741571dc1127a20bfd21f3cadef945655acf802c6c8900d23cc01840fa8d5",
+  "restored_sha256": "c35534eaebbbf0b767a6b55738905c2c7190c0928b2b7a3d024e84c445df8913",
+  "coordinate_bytes": 83208,
+  "coordinate_initial_sha256": "64757d782d0b77cef97cc2c3ca51afc268bafd1f688ec9f29a02d0e6495b9c2d",
+  "coordinate_restored_sha256": "64757d782d0b77cef97cc2c3ca51afc268bafd1f688ec9f29a02d0e6495b9c2d",
+  "codec_encodes": 1567079,
+  "codec_decodes": 3161894,
+  "forward_ms": 698.0771659999999,
+  "total_ms": 1370.875377
+}

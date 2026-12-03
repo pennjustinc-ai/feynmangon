@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "profile": "full",
+  "adapter": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "device": "",
+    "description": "",
+    "isFallbackAdapter": false
+  },
+  "rails": 1230260,
+  "words": 38446,
+  "coordinate_buffer_bytes": 615136,
+  "gate_calls": 24990080,
+  "forward_checkpoints": 15,
+  "forward_parts": 21,
+  "inverse_parts": 21,
+  "initial_sha256": "6382b37ce851a0cf99f9a8924659a5e3f12f39b3ea7c13f9f8a8bebb706540c2",
+  "forward_sha256": "e42179a738722e2c91d4a94876c4cc99ba4629cb1bcd27848cda8472e1364bd2",
+  "restored_sha256": "6382b37ce851a0cf99f9a8924659a5e3f12f39b3ea7c13f9f8a8bebb706540c2",
+  "initial_coordinate_sha256": "32cbb6267e2ea7779376223c9ab44abd12957c818c852eee500091e274109e33",
+  "restored_coordinate_sha256": "32cbb6267e2ea7779376223c9ab44abd12957c818c852eee500091e274109e33",
+  "forward_ms": 23084.399999976158,
+  "total_ms": 46403.39999997616,
+  "codec_errors": 0,
+  "scope": "custom serial WebGPU gate adapter with upstream Pass H functions, no vessel, no physical energy measurement"
+}

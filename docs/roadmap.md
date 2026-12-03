@@ -8,6 +8,13 @@ Phases 10–11: custom serial WebGPU adapter, boundary and extended smoke tests,
 
 Phase 12: same-device packed-integer comparison. Negative performance result for coordinate encoding.
 
-Next: import complete source and receipts, repeat tests and independent review, resolve licensing, compare direct geometric transformations to optimized conventional arithmetic, and measure end-to-end resources. Physical realization, autonomous particle dynamics, energy advantages and new complexity bounds remain unestablished.
+Private repository milestone: principal source implementation, integration runners, reproducible WebGPU build, original GPU/CPU receipts, mathematical specification and reproduction guide imported and hash-checked.
 
-No public release until the owner approves licensing and completes the audit.
+Remaining before public release:
+- Owner selects a license for original code and approves visibility change.
+- Confirm upstream licensing for any assets that would be distributed, particularly WGSL and fixtures; do not vendor them until resolved.
+- Independent reproduction and review; repeat the matched benchmark.
+- Compare direct geometric transformations against optimized conventional arithmetic, including end-to-end resource costs and precision.
+- Investigate intrinsic geometric computation and internal reversible instruction scheduling.
+
+Physical realization, autonomous particle dynamics, physical-energy advantages, new complexity bounds and scientific priority remain unestablished. Do not present an experimental logical construction as a physical polygon or a proof of unlimited memory.

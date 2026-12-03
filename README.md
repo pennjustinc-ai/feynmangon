@@ -1,42 +1,79 @@
 # Feynmangon
 
-**A succinct reversible geometric information architecture** — experimental research prototype.
+**A succinct reversible geometric information architecture**
 
-The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logical vertices and 1,268-bit addresses. It investigates exact cyclic navigation, geodesic distance, sparse writable corrections to a procedural information field, multiscale aggregation, and reversible computation.
+Experimental research prototype — private pre-release development snapshot.
 
-## Status
+The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logical vertices and exact 1,268-bit addresses. It investigates reversible cyclic navigation, graph geodesic distance, sparse writable corrections to a procedural information field, multiscale aggregation, and geometric coordinate representations.
 
-Private development snapshot, preparing v0.1.0. The full research implementation has been tested in CPU simulation and through a custom serial WebGPU adapter using Aquarius's Pass H coordinate functions. This initial repository includes a mathematical certificate, reversible boundary-increment circuit, and benchmark records. The remaining research implementation is being staged separately; no formal release or claim of priority is made.
+## What is implemented
+
+- Exact rational certificate for the minimum cyclic address modulus under the specified tolerance.
+- Fredkin-gate arithmetic compiler, hierarchical memory, multiscale generator and corrected aggregate sums.
+- Shared-state reversible instruction machine and deterministic gate-trace exporter.
+- Aquarius CPU gate and particle-coordinate integration.
+- Reproducible WebGPU laboratory with matched packed-integer and Pass H coordinate modes.
+- Original CPU and device verification receipts.
+
+The implementation is externally scheduled, not an autonomous reversible CPU. The current sparse memory holds 12 independently writable 32-bit payloads, not a physically allocated cell at each logical address.
 
 ## Quick start
 
-Python 3.10+ (standard library only):
+Python 3.10+, standard library only; a C compiler is recommended for the full trace.
 
 ```sh
 cd circuits
 python phase1.py
 python certify_area.py
+cc -O3 -shared -fPIC runner.c -o runner.so
+python export_trace.py --profile full --output trace_full
 ```
 
-See [mathematical specification](mathematics/specification.md), [benchmark receipts](benchmarks/README.md), and [roadmap](docs/roadmap.md).
+This generates 21 trace parts (approximately 150 MB), covering 12,495,040 forward Fredkin gates and 15 instruction checkpoints. The reverse trace is obtained by reversing gate order. Generated binary traces are not committed.
 
-## Experimental results
+To run the extended CPU verification suite, execute `python verify.py` from circuits. It is more expensive than the boundary and single-program checks.
 
-On an Apple Metal 3 WebGPU adapter, the full externally scheduled 15-instruction trace completed 24,990,080 controlled swaps (including inverse execution). Both the packed-integer and coordinate implementations reported exact logical and representation-state restoration and zero errors.
+### Reproduce the hardware experiment
 
-| Metric | Packed integer | Aquarius Pass H coordinates |
+Use the separately obtained [Aquarius archive at the tested revision](https://github.com/aquariuslab/aquarius/tree/bfe8082066f6aed714e7715eb95d3127c5ddd4fe). From the repository root:
+
+```sh
+python webgpu/build.py --aquarius /path/to/aquarius-main --trace circuits/trace_full
+```
+
+Open the generated `feynmangon_matched_benchmark.html` in a WebGPU-capable browser, select the generated trace_full folder and run both modes. The builder verifies upstream SHA-256 hashes and reproduces the exact Phase 12 HTML used for the reported experiment. See [reproduction guide](docs/reproduction.md).
+
+## Matched experimental result
+
+Both modes completed 24,990,080 controlled swaps including reversal, passed 15 forward instruction checkpoints, reported zero errors and restored the original logical and active representation state exactly on a non-fallback Apple Metal 3 WebGPU adapter.
+
+| Metric | Packed integers | Aquarius Pass H coordinates |
 | --- | ---: | ---: |
+| Forward wall time | 10.564 s | 23.190 s |
 | Full round trip | 21.103 s | 46.557 s |
-| Active state | 153,784 B | 615,136 B |
+| Active state bytes | 153,784 | 615,136 |
 
-The coordinate implementation was about 2.21 times slower and used four times the active state storage in this matched serial experiment. One run per mode; wall time includes host verification and file reads. No physical energy measurement or general-purpose speedup is established.
+The coordinate implementation was approximately 2.21 times slower and used four times the active state storage in this matched serial workload. These are single-run measurements; wall time includes host verification and trace reads. Active state is not total memory. There is no measured general-purpose speedup or physical-energy advantage.
 
-## Scope
+Original receipts: [packed](benchmarks/packed.json), [coordinate](benchmarks/coordinate.json), [full device run](benchmarks/device-full.json).
 
-The vertex space is implicit, not independently allocated physical memory. The defining criterion is π − N sin(π/N) < 1/(2 × 10^762); N sin(π/N) is the inscribed regular **2N-gon** area, not the N-gon area. The implemented logical cycle has N vertices. This distinction is preserved to avoid changing the tested modulus.
+## Repository organization
 
-Logical reversibility is not thermodynamic reversibility. The program is externally scheduled, not autonomous physical particle dynamics. Known arithmetic, Fredkin gates and succinct data structures are building blocks; novelty of the integrated architecture requires further literature review.
+| Directory | Contents |
+| --- | --- |
+| mathematics/ | Exact specification |
+| circuits/ | Gate compiler, reversible machine, certificate and trace export |
+| aquarius-integration/ | Hash-pinned CPU execution and memory tests |
+| webgpu/ | Browser host, custom shader adapter and reproducible build |
+| benchmarks/ | Original experimental receipts and comparison |
+| docs/ | Reproduction guide, audit and roadmap |
 
-## Attribution
+## Scientific scope
 
-[Aquarius](https://github.com/aquariuslab/aquarius) supplies the upstream geometric codecs and controlled-swap functions used in the separate integration experiments. The original project license is pending owner approval. See [third-party attribution](THIRD_PARTY_NOTICES.md). This is a prepublication working snapshot.
+The defining criterion is π − N sin(π/N) ≤ 1/(2 × 10^762). The expression N sin(π/N) is the area of a regular 2N-sided polygon inscribed in the unit circle, not the area of an N-sided polygon. The computational cycle has N logical vertices. See the [mathematical specification](mathematics/specification.md).
+
+Logical reversibility does not imply thermodynamic reversibility. The prototype does not demonstrate autonomous physical particle dynamics, unlimited independent memory, a violation of Landauer's principle, or a new computational complexity bound. Known arithmetic, reversible gates and succinct data structures are building blocks; priority and novelty of the integrated architecture remain subject to literature review.
+
+## Attribution and licensing
+
+[Aquarius](https://github.com/aquariuslab/aquarius) supplies the upstream coordinate codecs and controlled-swap functions. Upstream code and data are not vendored; the reproducible build uses a locally supplied, hash-pinned checkout. See [third-party notices](THIRD_PARTY_NOTICES.md). The original Feynmangon project's license is pending owner approval. No public release or formal version tag has been made.
