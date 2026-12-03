@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "counts": {
+    "width_3": 1975,
+    "width_5": 107,
+    "width_7": 117,
+    "width_17": 118,
+    "width_31": 118
+  },
+  "complete": 2084,
+  "incomplete": 351,
+  "roundtrip_gates": 3676871768,
+  "full_width": {},
+  "seconds": 4.015413858999636,
+  "scope": "Continuous CPU Fredkin simulation: original four inputs only, fixed public depth, gate-generated history, scaled degree-two moments and clean full inverse. Domain n>0, all inputs canonical, m<=p/2."
+}

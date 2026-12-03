@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "counts": {
+    "full_insufficient": 1
+  },
+  "complete": 0,
+  "incomplete": 1,
+  "roundtrip_gates": 9419439900,
+  "full_width": {
+    "full_insufficient": [
+      {
+        "depth": 1,
+        "done": 0,
+        "forward_gates": 4709719950,
+        "roundtrip_gates": 9419439900,
+        "logical_bits": 106172,
+        "integer_gates": 1604628426,
+        "contraction_gates": 3105091524,
+        "transfer_gates": 0,
+        "seconds": 11.0586,
+        "result": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ]
+  },
+  "seconds": 11.186550620000162,
+  "scope": "Continuous CPU Fredkin simulation: original four inputs only, fixed public depth, gate-generated history, scaled degree-two moments and clean full inverse. Domain n>0, all inputs canonical, m<=p/2."
+}
