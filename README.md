@@ -2,7 +2,7 @@
 
 **A succinct reversible geometric information architecture**
 
-Experimental research prototype — v0.10.0 research snapshot (through Phase 13X).
+Experimental research prototype — v0.11.0 research snapshot (through Phase 13Z).
 
 The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logical vertices and exact 1,268-bit addresses. It investigates reversible cyclic navigation, graph geodesic distance, sparse writable corrections to a procedural information field, multiscale aggregation, and geometric coordinate representations.
 
@@ -16,6 +16,15 @@ The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logi
 - Original CPU and device verification receipts.
 
 The implementation is externally scheduled, not an autonomous reversible CPU. The current sparse memory holds 12 independently writable 32-bit payloads, not a physically allocated cell at each logical address.
+
+## v0.11.0 research supplement — Phases 13Y–Z
+
+The [research index](research/phase13/INDEX.md) covers Phases 13A–Z.
+
+- [13Y — Fixed-geometry reversible prefix evaluation](research/phase13/Y/README.md): uses one runtime recurrence and verified public baseline for a private cutoff. The archived degree-one full-width comparison reduces forward gates by 50.38% and logical bits by 42.02% relative to the equivalent 13X case. Full-depth geometric projections are not executed polynomial circuits.
+- [13Z — Geometry-compiled Euclidean integer history](research/phase13/Z/README.md): specializes the reversible integer core to public divisors, multipliers and per-layer widths. The archived actual 761-layer lane executes 63,415,622,827 forward Fredkins and exactly restores its state after cleanup (126,831,245,654 roundtrip). The nine-lane integer-history projection with cleanup is 1,141,481,211,092 gates, versus the earlier 10,990,100,089,674 fixed-width integer-core projection. These are component counts, not end-to-end speedups. Polynomial contraction and full generic observation remain outstanding.
+
+Both archive manifests passed; all C++ components compiled. Fresh Y verification reproduced all 514 gate cases (38,529,773,138 roundtrip gates) and 72 conventional geometry residues. Fresh Z verification reproduced all 2,751 small and short full-width cases (3,123,024,584 roundtrip gates), nine-lane resource projections and 72 conventional contraction residues. The original 761-layer gate execution receipt is preserved but that long run was not freshly repeated. All 31 directly transferred original files matched their Git blob hashes. The 5,885,006-byte deterministic Z schedule receipt was too large for the connector transfer; its exact generator, inputs and checksum are included, and a fresh local regeneration matched the original byte-for-byte. See [regeneration instructions](research/phase13/Z/REGENERATE-GEOMETRY.md) and [v0.11.0 release notes](docs/release-v0.11.0.md). No physical hardware, energy or scientific priority claim is made.
 
 ## v0.10.0 research supplement — Phases 13W–X
 

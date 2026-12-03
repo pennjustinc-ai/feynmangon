@@ -1,0 +1,16 @@
+forward 100/761 gates 21090322353
+forward 200/761 gates 37165985840
+forward 300/761 gates 48498491560
+forward 400/761 gates 56054058389
+forward 500/761 gates 60658020041
+forward 600/761 gates 62803687100
+forward 700/761 gates 63389000997
+reverse 700 remaining gates 63442244458
+reverse 600 remaining gates 64027557999
+reverse 500 remaining gates 66173224672
+reverse 400 remaining gates 70777186002
+reverse 300 remaining gates 78332752528
+reverse 200 remaining gates 89665257904
+reverse 100 remaining gates 105740921091
+reverse 0 remaining gates 126831229300
+actual {'label': 'actual', 'cases': 1, 'layers': 761, 'completed': 1, 'roundtrip_gates': 126831245654, 'seconds': 177.33854882800006}

@@ -1,0 +1,39 @@
+{
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "gate_cases": 514,
+  "complete": 476,
+  "incomplete": 38,
+  "gate_verified_residues": 1842,
+  "executed_roundtrip_gates": 38529773138,
+  "actual_geometry_conventional_verified_residues": 72,
+  "comparison": {
+    "archived_phase13x_forward_gates": 23914433195,
+    "phase13y_forward_gates": 11865566013,
+    "gate_reduction": 0.5038324380825869,
+    "archived_phase13x_logical_bits": 328728,
+    "phase13y_logical_bits": 190588,
+    "memory_reduction": 0.4202258402083181,
+    "archived_phase13x_seconds": 51.1295,
+    "phase13y_seconds": 26.0706,
+    "same_output": true,
+    "scope": "Archived 13X reference, not matched same-run timing; equivalent normalized offset"
+  },
+  "geometry": {
+    "public_depth_bound": 761,
+    "observed_depths": [
+      758,
+      758,
+      759,
+      759,
+      758,
+      758,
+      758,
+      759,
+      758
+    ],
+    "integer_projection_fixed_width": 10990100089674,
+    "integer_projection_tapered": 3723968994570,
+    "taper_ratio": 2.951179267523146,
+    "scope": "No actual full-depth gate run; projection excludes polynomial costs and integration overhead"
+  }
+}

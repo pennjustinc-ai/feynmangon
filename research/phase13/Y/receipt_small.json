@@ -1,0 +1,5299 @@
+{
+  "cases": 513,
+  "complete": 475,
+  "incomplete": 38,
+  "verified_residues": 1840,
+  "roundtrip_gates": 14798641112,
+  "seconds": 20.280423365999013,
+  "configs": [
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.00400162599999021,
+      "public_parameters": [
+        "1",
+        "0",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.00255594000009296,
+      "public_parameters": [
+        "1",
+        "0",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0031578519992763177,
+      "public_parameters": [
+        "1",
+        "0",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.002784873000564403,
+      "public_parameters": [
+        "1",
+        "0",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.0028317629994489835,
+      "public_parameters": [
+        "1",
+        "0",
+        "0",
+        "2"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.0027780330001405673,
+      "public_parameters": [
+        "1",
+        "0",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.0028694089996861294,
+      "public_parameters": [
+        "1",
+        "0",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.004269186999408703,
+      "public_parameters": [
+        "1",
+        "0",
+        "0",
+        "3"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.006953507999241992,
+      "public_parameters": [
+        "1",
+        "0",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0034734239998215344,
+      "public_parameters": [
+        "1",
+        "1",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0033677159999569994,
+      "public_parameters": [
+        "1",
+        "1",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0037109200002305442,
+      "public_parameters": [
+        "1",
+        "1",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.004019283000161522,
+      "public_parameters": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.004369936999864876,
+      "public_parameters": [
+        "1",
+        "1",
+        "0",
+        "2"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.0038919010003155563,
+      "public_parameters": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.004116198000701843,
+      "public_parameters": [
+        "1",
+        "1",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.004255251999893517,
+      "public_parameters": [
+        "1",
+        "1",
+        "0",
+        "3"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.0036370600000736886,
+      "public_parameters": [
+        "1",
+        "1",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0038281710003502667,
+      "public_parameters": [
+        "1",
+        "6",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0037546859994108672,
+      "public_parameters": [
+        "1",
+        "6",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.003041216999918106,
+      "public_parameters": [
+        "1",
+        "6",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.003948245999708888,
+      "public_parameters": [
+        "1",
+        "6",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.004066387999955623,
+      "public_parameters": [
+        "1",
+        "6",
+        "0",
+        "2"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.0065508410007169005,
+      "public_parameters": [
+        "1",
+        "6",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.008513831999152899,
+      "public_parameters": [
+        "1",
+        "6",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.0055724389994793455,
+      "public_parameters": [
+        "1",
+        "6",
+        "0",
+        "3"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.003438476999690465,
+      "public_parameters": [
+        "1",
+        "6",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "1",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.003030611000212957,
+      "public_parameters": [
+        "3",
+        "0",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "3",
+        "3",
+        "5"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0029871810002077837,
+      "public_parameters": [
+        "3",
+        "0",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "3",
+        "3",
+        "5"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0026231809997625533,
+      "public_parameters": [
+        "3",
+        "0",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "3",
+        "3",
+        "5"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.002949349000118673,
+      "public_parameters": [
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "3",
+        "3",
+        "5"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.0035949260000052163,
+      "public_parameters": [
+        "3",
+        "0",
+        "0",
+        "2"
+      ],
+      "public_baseline": [
+        "3",
+        "3",
+        "5"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.0028796149999834597,
+      "public_parameters": [
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "3",
+        "3",
+        "5"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.002636739999616111,
+      "public_parameters": [
+        "3",
+        "0",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "3",
+        "3",
+        "5"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.0026505309997446602,
+      "public_parameters": [
+        "3",
+        "0",
+        "0",
+        "3"
+      ],
+      "public_baseline": [
+        "3",
+        "3",
+        "5"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.0034914430007120245,
+      "public_parameters": [
+        "3",
+        "0",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "3",
+        "3",
+        "5"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0024608580006315606,
+      "public_parameters": [
+        "3",
+        "1",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "6",
+        "1",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.002392073999544664,
+      "public_parameters": [
+        "3",
+        "1",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "6",
+        "1",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0028068760002497584,
+      "public_parameters": [
+        "3",
+        "1",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "6",
+        "1",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 4,
+      "incomplete": 1,
+      "verified_residues": 12,
+      "roundtrip_gates": 1162952,
+      "seconds": 0.00471290199948271,
+      "public_parameters": [
+        "3",
+        "1",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "5",
+        "6",
+        "3"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ],
+        "3": [
+          208302,
+          1227,
+          37470,
+          170402,
+          304,
+          126,
+          235
+        ],
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 4,
+      "incomplete": 1,
+      "verified_residues": 12,
+      "roundtrip_gates": 1162952,
+      "seconds": 0.004053102999932889,
+      "public_parameters": [
+        "3",
+        "1",
+        "0",
+        "2"
+      ],
+      "public_baseline": [
+        "4",
+        "5",
+        "2"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ],
+        "3": [
+          208302,
+          1227,
+          37470,
+          170402,
+          304,
+          126,
+          235
+        ],
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 4,
+      "incomplete": 1,
+      "verified_residues": 12,
+      "roundtrip_gates": 1162952,
+      "seconds": 0.00408951800000068,
+      "public_parameters": [
+        "3",
+        "1",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "5",
+        "6",
+        "3"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ],
+        "3": [
+          208302,
+          1227,
+          37470,
+          170402,
+          304,
+          126,
+          235
+        ],
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 15,
+      "roundtrip_gates": 1235716,
+      "seconds": 0.004335245999754989,
+      "public_parameters": [
+        "3",
+        "1",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "5",
+        "6",
+        "3"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ],
+        "3": [
+          208302,
+          1227,
+          37470,
+          170402,
+          304,
+          126,
+          235
+        ],
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 819112,
+      "seconds": 0.0036637399998653564,
+      "public_parameters": [
+        "3",
+        "1",
+        "0",
+        "3"
+      ],
+      "public_baseline": [
+        "3",
+        "3",
+        "5"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 15,
+      "roundtrip_gates": 1235716,
+      "seconds": 0.007567919999928563,
+      "public_parameters": [
+        "3",
+        "1",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "5",
+        "6",
+        "3"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ],
+        "3": [
+          208302,
+          1227,
+          37470,
+          170402,
+          304,
+          126,
+          235
+        ],
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.002470041000378842,
+      "public_parameters": [
+        "3",
+        "6",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "0",
+        "5",
+        "3"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0027505910002219025,
+      "public_parameters": [
+        "3",
+        "6",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "0",
+        "5",
+        "3"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0023906220003482304,
+      "public_parameters": [
+        "3",
+        "6",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "0",
+        "5",
+        "3"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.0025021299998115865,
+      "public_parameters": [
+        "3",
+        "6",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "5",
+        "4",
+        "4"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.002514286999939941,
+      "public_parameters": [
+        "3",
+        "6",
+        "0",
+        "2"
+      ],
+      "public_baseline": [
+        "5",
+        "4",
+        "4"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.002578984000138007,
+      "public_parameters": [
+        "3",
+        "6",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "5",
+        "4",
+        "4"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.0027975619996141177,
+      "public_parameters": [
+        "3",
+        "6",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "2",
+        "6",
+        "2"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.004061034999722324,
+      "public_parameters": [
+        "3",
+        "6",
+        "0",
+        "3"
+      ],
+      "public_baseline": [
+        "2",
+        "6",
+        "2"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.0029394439998213784,
+      "public_parameters": [
+        "3",
+        "6",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "2",
+        "6",
+        "2"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.002469820000442269,
+      "public_parameters": [
+        "6",
+        "0",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "6",
+        "1",
+        "6"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0025906410000970936,
+      "public_parameters": [
+        "6",
+        "0",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "6",
+        "1",
+        "6"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0025444630000492907,
+      "public_parameters": [
+        "6",
+        "0",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "6",
+        "1",
+        "6"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.002596380999420944,
+      "public_parameters": [
+        "6",
+        "0",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "6",
+        "1",
+        "6"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.0024558400000387337,
+      "public_parameters": [
+        "6",
+        "0",
+        "0",
+        "2"
+      ],
+      "public_baseline": [
+        "6",
+        "1",
+        "6"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.002470542000082787,
+      "public_parameters": [
+        "6",
+        "0",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "6",
+        "1",
+        "6"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.0031791539995538187,
+      "public_parameters": [
+        "6",
+        "0",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "6",
+        "1",
+        "6"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.0027791640004579676,
+      "public_parameters": [
+        "6",
+        "0",
+        "0",
+        "3"
+      ],
+      "public_baseline": [
+        "6",
+        "1",
+        "6"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.0033059939996746834,
+      "public_parameters": [
+        "6",
+        "0",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "6",
+        "1",
+        "6"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.002593895999780216,
+      "public_parameters": [
+        "6",
+        "1",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "0",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0027156790001754416,
+      "public_parameters": [
+        "6",
+        "1",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "0",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.002354829000069003,
+      "public_parameters": [
+        "6",
+        "1",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "0",
+        "0",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 4,
+      "incomplete": 1,
+      "verified_residues": 12,
+      "roundtrip_gates": 1162952,
+      "seconds": 0.004660312999476446,
+      "public_parameters": [
+        "6",
+        "1",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "1",
+        "5",
+        "3"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ],
+        "3": [
+          208302,
+          1227,
+          37470,
+          170402,
+          304,
+          126,
+          235
+        ],
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 4,
+      "incomplete": 1,
+      "verified_residues": 12,
+      "roundtrip_gates": 1162952,
+      "seconds": 0.004851830000006885,
+      "public_parameters": [
+        "6",
+        "1",
+        "0",
+        "2"
+      ],
+      "public_baseline": [
+        "5",
+        "3",
+        "3"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ],
+        "3": [
+          208302,
+          1227,
+          37470,
+          170402,
+          304,
+          126,
+          235
+        ],
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 4,
+      "incomplete": 1,
+      "verified_residues": 12,
+      "roundtrip_gates": 1162952,
+      "seconds": 0.004442866999852413,
+      "public_parameters": [
+        "6",
+        "1",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "1",
+        "5",
+        "3"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ],
+        "3": [
+          208302,
+          1227,
+          37470,
+          170402,
+          304,
+          126,
+          235
+        ],
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 15,
+      "roundtrip_gates": 1387480,
+      "seconds": 0.00461392400029581,
+      "public_parameters": [
+        "6",
+        "1",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "6",
+        "4",
+        "4"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ],
+        "3": [
+          208302,
+          1227,
+          37470,
+          170402,
+          304,
+          126,
+          235
+        ],
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 15,
+      "roundtrip_gates": 1387480,
+      "seconds": 0.008446777000244765,
+      "public_parameters": [
+        "6",
+        "1",
+        "0",
+        "3"
+      ],
+      "public_baseline": [
+        "2",
+        "6",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ],
+        "3": [
+          208302,
+          1227,
+          37470,
+          170402,
+          304,
+          126,
+          235
+        ],
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 15,
+      "roundtrip_gates": 1387480,
+      "seconds": 0.00449501599996438,
+      "public_parameters": [
+        "6",
+        "1",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "6",
+        "4",
+        "4"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ],
+        "3": [
+          208302,
+          1227,
+          37470,
+          170402,
+          304,
+          126,
+          235
+        ],
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0026631249993442907,
+      "public_parameters": [
+        "6",
+        "6",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "5",
+        "2",
+        "5"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.0023702409998804796,
+      "public_parameters": [
+        "6",
+        "6",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "5",
+        "2",
+        "5"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 3,
+      "complete": 3,
+      "incomplete": 0,
+      "verified_residues": 9,
+      "roundtrip_gates": 370056,
+      "seconds": 0.00248458300029597,
+      "public_parameters": [
+        "6",
+        "6",
+        "0",
+        "1"
+      ],
+      "public_baseline": [
+        "5",
+        "2",
+        "5"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.0028277820001676446,
+      "public_parameters": [
+        "6",
+        "6",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "2",
+        "5",
+        "2"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.00254342500011262,
+      "public_parameters": [
+        "6",
+        "6",
+        "0",
+        "2"
+      ],
+      "public_baseline": [
+        "2",
+        "5",
+        "2"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 12,
+      "roundtrip_gates": 442820,
+      "seconds": 0.0026674219998312765,
+      "public_parameters": [
+        "6",
+        "6",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "2",
+        "5",
+        "2"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.0029090589996485505,
+      "public_parameters": [
+        "6",
+        "6",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "1",
+        "6",
+        "1"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.005231610000009823,
+      "public_parameters": [
+        "6",
+        "6",
+        "0",
+        "3"
+      ],
+      "public_baseline": [
+        "1",
+        "6",
+        "1"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 3,
+      "max_power": 2,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 15,
+      "roundtrip_gates": 515584,
+      "seconds": 0.003215297999304312,
+      "public_parameters": [
+        "6",
+        "6",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "1",
+        "6",
+        "1"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          36382,
+          463,
+          12490,
+          23766,
+          0,
+          126,
+          34
+        ],
+        "2": [
+          112264,
+          845,
+          24980,
+          87006,
+          152,
+          126,
+          118
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 5,
+      "max_power": 3,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 20,
+      "roundtrip_gates": 16874892,
+      "seconds": 0.044957373999750416,
+      "public_parameters": [
+        "12",
+        "23",
+        "2",
+        "14"
+      ],
+      "public_baseline": [
+        "24",
+        "9",
+        "1",
+        "19"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "4": [
+          1406241,
+          5139,
+          122088,
+          1283175,
+          768,
+          210,
+          680
+        ],
+        "5": [
+          1885549,
+          6410,
+          152610,
+          1731705,
+          1024,
+          210,
+          924
+        ],
+        "3": [
+          926933,
+          3868,
+          91566,
+          834645,
+          512,
+          210,
+          436
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 5,
+      "max_power": 3,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 16,
+      "roundtrip_gates": 1612772,
+      "seconds": 0.005788352999843482,
+      "public_parameters": [
+        "19",
+        "4",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "20",
+        "18",
+        "17",
+        "15"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          119587,
+          1321,
+          30522,
+          88855,
+          0,
+          210,
+          46
+        ],
+        "2": [
+          447625,
+          2592,
+          61044,
+          386115,
+          256,
+          210,
+          192
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 5,
+      "max_power": 3,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 20,
+      "roundtrip_gates": 11123196,
+      "seconds": 0.03217534600025829,
+      "public_parameters": [
+        "23",
+        "16",
+        "5",
+        "13"
+      ],
+      "public_baseline": [
+        "23",
+        "15",
+        "7",
+        "25"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "3": [
+          926933,
+          3863,
+          91566,
+          834645,
+          512,
+          210,
+          436
+        ],
+        "4": [
+          1406241,
+          5134,
+          122088,
+          1283175,
+          768,
+          210,
+          680
+        ],
+        "2": [
+          447625,
+          2592,
+          61044,
+          386115,
+          256,
+          210,
+          192
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 5,
+      "max_power": 3,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 20,
+      "roundtrip_gates": 11123196,
+      "seconds": 0.030240763000620063,
+      "public_parameters": [
+        "25",
+        "23",
+        "2",
+        "4"
+      ],
+      "public_baseline": [
+        "17",
+        "19",
+        "23",
+        "11"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "3": [
+          926933,
+          3863,
+          91566,
+          834645,
+          512,
+          210,
+          436
+        ],
+        "4": [
+          1406241,
+          5134,
+          122088,
+          1283175,
+          768,
+          210,
+          680
+        ],
+        "2": [
+          447625,
+          2592,
+          61044,
+          386115,
+          256,
+          210,
+          192
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 5,
+      "max_power": 3,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 20,
+      "roundtrip_gates": 1851946,
+      "seconds": 0.006913289000294753,
+      "public_parameters": [
+        "3",
+        "28",
+        "10",
+        "14"
+      ],
+      "public_baseline": [
+        "9",
+        "13",
+        "23",
+        "12"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          119587,
+          1326,
+          30522,
+          88855,
+          0,
+          210,
+          46
+        ],
+        "2": [
+          447625,
+          2597,
+          61044,
+          386115,
+          256,
+          210,
+          192
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 5,
+      "max_power": 3,
+      "cases": 5,
+      "complete": 4,
+      "incomplete": 1,
+      "verified_residues": 16,
+      "roundtrip_gates": 9269330,
+      "seconds": 0.024175323999770626,
+      "public_parameters": [
+        "27",
+        "17",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "10",
+        "25",
+        "11",
+        "13"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "3": [
+          926933,
+          3863,
+          91566,
+          834645,
+          512,
+          210,
+          436
+        ],
+        "4": [
+          1406241,
+          5134,
+          122088,
+          1283175,
+          768,
+          210,
+          680
+        ],
+        "2": [
+          447625,
+          2592,
+          61044,
+          386115,
+          256,
+          210,
+          192
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 5,
+      "max_power": 3,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 20,
+      "roundtrip_gates": 5674040,
+      "seconds": 0.013544303999879048,
+      "public_parameters": [
+        "19",
+        "19",
+        "2",
+        "3"
+      ],
+      "public_baseline": [
+        "23",
+        "3",
+        "7",
+        "0"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          447625,
+          2592,
+          61044,
+          386115,
+          256,
+          210,
+          192
+        ],
+        "3": [
+          926933,
+          3863,
+          91566,
+          834645,
+          512,
+          210,
+          436
+        ],
+        "1": [
+          119587,
+          1321,
+          30522,
+          88855,
+          0,
+          210,
+          46
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 5,
+      "max_power": 3,
+      "cases": 5,
+      "complete": 4,
+      "incomplete": 1,
+      "verified_residues": 16,
+      "roundtrip_gates": 9269330,
+      "seconds": 0.022120245000223804,
+      "public_parameters": [
+        "17",
+        "5",
+        "5",
+        "6"
+      ],
+      "public_baseline": [
+        "13",
+        "15",
+        "15",
+        "6"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "3": [
+          926933,
+          3858,
+          91566,
+          834645,
+          512,
+          210,
+          436
+        ],
+        "4": [
+          1406241,
+          5129,
+          122088,
+          1283175,
+          768,
+          210,
+          680
+        ],
+        "2": [
+          447625,
+          2587,
+          61044,
+          386115,
+          256,
+          210,
+          192
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 7,
+      "max_power": 4,
+      "cases": 5,
+      "complete": 4,
+      "incomplete": 1,
+      "verified_residues": 20,
+      "roundtrip_gates": 28546000,
+      "seconds": 0.060601303999646916,
+      "public_parameters": [
+        "6",
+        "81",
+        "27",
+        "31"
+      ],
+      "public_baseline": [
+        "47",
+        "36",
+        "20",
+        "27",
+        "94"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "3": [
+          2854600,
+          9531,
+          169182,
+          2684404,
+          720,
+          294,
+          745
+        ],
+        "4": [
+          4453342,
+          12766,
+          225576,
+          4226392,
+          1080,
+          294,
+          1197
+        ],
+        "2": [
+          1255858,
+          6296,
+          112788,
+          1142416,
+          360,
+          294,
+          293
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 7,
+      "max_power": 4,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 25,
+      "roundtrip_gates": 34255200,
+      "seconds": 0.07035054200059676,
+      "public_parameters": [
+        "48",
+        "10",
+        "7",
+        "41"
+      ],
+      "public_baseline": [
+        "54",
+        "70",
+        "104",
+        "58",
+        "57"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "3": [
+          2854600,
+          9538,
+          169182,
+          2684404,
+          720,
+          294,
+          745
+        ],
+        "4": [
+          4453342,
+          12773,
+          225576,
+          4226392,
+          1080,
+          294,
+          1197
+        ],
+        "2": [
+          1255858,
+          6303,
+          112788,
+          1142416,
+          360,
+          294,
+          293
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 7,
+      "max_power": 4,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 25,
+      "roundtrip_gates": 53440104,
+      "seconds": 0.10988047000046208,
+      "public_parameters": [
+        "57",
+        "26",
+        "45",
+        "51"
+      ],
+      "public_baseline": [
+        "3",
+        "62",
+        "24",
+        "65",
+        "17"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "4": [
+          4453342,
+          12752,
+          225576,
+          4226392,
+          1080,
+          294,
+          1197
+        ],
+        "5": [
+          6052084,
+          15987,
+          281970,
+          5768380,
+          1440,
+          294,
+          1649
+        ],
+        "3": [
+          2854600,
+          9517,
+          169182,
+          2684404,
+          720,
+          294,
+          745
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 7,
+      "max_power": 4,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 25,
+      "roundtrip_gates": 53440104,
+      "seconds": 0.11284178100049758,
+      "public_parameters": [
+        "46",
+        "68",
+        "57",
+        "59"
+      ],
+      "public_baseline": [
+        "118",
+        "122",
+        "29",
+        "108",
+        "49"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "4": [
+          4453342,
+          12773,
+          225576,
+          4226392,
+          1080,
+          294,
+          1197
+        ],
+        "5": [
+          6052084,
+          16008,
+          281970,
+          5768380,
+          1440,
+          294,
+          1649
+        ],
+        "3": [
+          2854600,
+          9538,
+          169182,
+          2684404,
+          720,
+          294,
+          745
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 7,
+      "max_power": 4,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 25,
+      "roundtrip_gates": 72625008,
+      "seconds": 0.20736096699965856,
+      "public_parameters": [
+        "45",
+        "11",
+        "5",
+        "28"
+      ],
+      "public_baseline": [
+        "39",
+        "36",
+        "39",
+        "58",
+        "18"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "5": [
+          6052084,
+          16001,
+          281970,
+          5768380,
+          1440,
+          294,
+          1649
+        ],
+        "6": [
+          7650826,
+          19236,
+          338364,
+          7310368,
+          1800,
+          294,
+          2101
+        ],
+        "4": [
+          4453342,
+          12766,
+          225576,
+          4226392,
+          1080,
+          294,
+          1197
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 7,
+      "max_power": 4,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 25,
+      "roundtrip_gates": 16328964,
+      "seconds": 0.03580120399965381,
+      "public_parameters": [
+        "28",
+        "42",
+        "14",
+        "18"
+      ],
+      "public_baseline": [
+        "30",
+        "31",
+        "76",
+        "119",
+        "50"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          1255858,
+          6296,
+          112788,
+          1142416,
+          360,
+          294,
+          293
+        ],
+        "3": [
+          2854600,
+          9531,
+          169182,
+          2684404,
+          720,
+          294,
+          745
+        ],
+        "1": [
+          286450,
+          3061,
+          56394,
+          229762,
+          0,
+          294,
+          61
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 7,
+      "max_power": 4,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 25,
+      "roundtrip_gates": 34255200,
+      "seconds": 0.06368373300028907,
+      "public_parameters": [
+        "21",
+        "65",
+        "18",
+        "59"
+      ],
+      "public_baseline": [
+        "122",
+        "41",
+        "69",
+        "115",
+        "60"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "3": [
+          2854600,
+          9538,
+          169182,
+          2684404,
+          720,
+          294,
+          745
+        ],
+        "4": [
+          4453342,
+          12773,
+          225576,
+          4226392,
+          1080,
+          294,
+          1197
+        ],
+        "2": [
+          1255858,
+          6303,
+          112788,
+          1142416,
+          360,
+          294,
+          293
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 7,
+      "max_power": 4,
+      "cases": 5,
+      "complete": 4,
+      "incomplete": 1,
+      "verified_residues": 20,
+      "roundtrip_gates": 13817248,
+      "seconds": 0.04334503800055245,
+      "public_parameters": [
+        "11",
+        "55",
+        "1",
+        "2"
+      ],
+      "public_baseline": [
+        "2",
+        "114",
+        "89",
+        "17",
+        "124"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          1255858,
+          6289,
+          112788,
+          1142416,
+          360,
+          294,
+          293
+        ],
+        "3": [
+          2854600,
+          9524,
+          169182,
+          2684404,
+          720,
+          294,
+          745
+        ],
+        "1": [
+          286450,
+          3054,
+          56394,
+          229762,
+          0,
+          294,
+          61
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 17,
+      "max_power": 5,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 30,
+      "roundtrip_gates": 459223668,
+      "seconds": 0.8420013550003205,
+      "public_parameters": [
+        "51",
+        "9",
+        "8",
+        "42"
+      ],
+      "public_baseline": [
+        "308",
+        "10050",
+        "114648",
+        "66677",
+        "97969",
+        "7876"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "4": [
+          38268639,
+          51614,
+          1213416,
+          37051869,
+          2640,
+          714,
+          1960
+        ],
+        "5": [
+          52529437,
+          64875,
+          1516770,
+          51008433,
+          3520,
+          714,
+          2730
+        ],
+        "3": [
+          24007841,
+          38353,
+          910062,
+          23095305,
+          1760,
+          714,
+          1190
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 17,
+      "max_power": 5,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 30,
+      "roundtrip_gates": 129915828,
+      "seconds": 0.17676274600034958,
+      "public_parameters": [
+        "6",
+        "55",
+        "19",
+        "22"
+      ],
+      "public_baseline": [
+        "45",
+        "157",
+        "635",
+        "2749",
+        "12395",
+        "57397"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          9747043,
+          25092,
+          606708,
+          9138741,
+          880,
+          714,
+          420
+        ],
+        "3": [
+          24007841,
+          38353,
+          910062,
+          23095305,
+          1760,
+          714,
+          1190
+        ],
+        "1": [
+          1961901,
+          11831,
+          303354,
+          1657833,
+          0,
+          714,
+          77
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 17,
+      "max_power": 5,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 30,
+      "roundtrip_gates": 630353244,
+      "seconds": 1.0152259360002063,
+      "public_parameters": [
+        "43",
+        "41",
+        "1",
+        "15"
+      ],
+      "public_baseline": [
+        "2494",
+        "70464",
+        "15503",
+        "83347",
+        "65678",
+        "47969"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "5": [
+          52529437,
+          64875,
+          1516770,
+          51008433,
+          3520,
+          714,
+          2730
+        ],
+        "6": [
+          66790235,
+          78136,
+          1820124,
+          64964997,
+          4400,
+          714,
+          3500
+        ],
+        "4": [
+          38268639,
+          51614,
+          1213416,
+          37051869,
+          2640,
+          714,
+          1960
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 17,
+      "max_power": 5,
+      "cases": 5,
+      "complete": 4,
+      "incomplete": 1,
+      "verified_residues": 24,
+      "roundtrip_gates": 110421742,
+      "seconds": 0.17429273099969578,
+      "public_parameters": [
+        "26",
+        "16",
+        "0",
+        "3"
+      ],
+      "public_baseline": [
+        "1751",
+        "29686",
+        "42802",
+        "24006",
+        "37310",
+        "93171"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          9747043,
+          25092,
+          606708,
+          9138741,
+          880,
+          714,
+          420
+        ],
+        "3": [
+          24007841,
+          38353,
+          910062,
+          23095305,
+          1760,
+          714,
+          1190
+        ],
+        "1": [
+          1961901,
+          11831,
+          303354,
+          1657833,
+          0,
+          714,
+          77
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 17,
+      "max_power": 5,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 30,
+      "roundtrip_gates": 288094092,
+      "seconds": 0.44985707599971647,
+      "public_parameters": [
+        "20",
+        "61",
+        "44",
+        "53"
+      ],
+      "public_baseline": [
+        "245",
+        "3096",
+        "44824",
+        "39901",
+        "110565",
+        "119717"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "3": [
+          24007841,
+          38353,
+          910062,
+          23095305,
+          1760,
+          714,
+          1190
+        ],
+        "4": [
+          38268639,
+          51614,
+          1213416,
+          37051869,
+          2640,
+          714,
+          1960
+        ],
+        "2": [
+          9747043,
+          25092,
+          606708,
+          9138741,
+          880,
+          714,
+          420
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 17,
+      "max_power": 5,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 30,
+      "roundtrip_gates": 459223668,
+      "seconds": 0.7620831559997896,
+      "public_parameters": [
+        "23",
+        "19",
+        "47",
+        "50"
+      ],
+      "public_baseline": [
+        "129",
+        "1808",
+        "29822",
+        "5968",
+        "31529",
+        "43086"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "4": [
+          38268639,
+          51614,
+          1213416,
+          37051869,
+          2640,
+          714,
+          1960
+        ],
+        "5": [
+          52529437,
+          64875,
+          1516770,
+          51008433,
+          3520,
+          714,
+          2730
+        ],
+        "3": [
+          24007841,
+          38353,
+          910062,
+          23095305,
+          1760,
+          714,
+          1190
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 17,
+      "max_power": 5,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 30,
+      "roundtrip_gates": 35189294,
+      "seconds": 0.05069948800064594,
+      "public_parameters": [
+        "7",
+        "99",
+        "1",
+        "11"
+      ],
+      "public_baseline": [
+        "196",
+        "840",
+        "4060",
+        "20916",
+        "112084",
+        "92456"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          1961901,
+          11831,
+          303354,
+          1657833,
+          0,
+          714,
+          77
+        ],
+        "2": [
+          9747043,
+          25092,
+          606708,
+          9138741,
+          880,
+          714,
+          420
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 17,
+      "max_power": 5,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 30,
+      "roundtrip_gates": 186959020,
+      "seconds": 0.2409477169994716,
+      "public_parameters": [
+        "20",
+        "4",
+        "4",
+        "17"
+      ],
+      "public_baseline": [
+        "60",
+        "730",
+        "10450",
+        "29853",
+        "99921",
+        "95923"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          9747043,
+          25075,
+          606708,
+          9138741,
+          880,
+          714,
+          420
+        ],
+        "3": [
+          24007841,
+          38336,
+          910062,
+          23095305,
+          1760,
+          714,
+          1190
+        ],
+        "1": [
+          1961901,
+          11814,
+          303354,
+          1657833,
+          0,
+          714,
+          77
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 31,
+      "max_power": 7,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 40,
+      "roundtrip_gates": 974315896,
+      "seconds": 1.1629291939998438,
+      "public_parameters": [
+        "19",
+        "72",
+        "17",
+        "34"
+      ],
+      "public_baseline": [
+        "381",
+        "4643",
+        "64129",
+        "946229",
+        "14550373",
+        "230159453",
+        "1568835222",
+        "821619913"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          53994869,
+          106781,
+          1956756,
+          52035203,
+          1608,
+          1302,
+          761
+        ],
+        "3": [
+          158341667,
+          164690,
+          2935134,
+          155402015,
+          3216,
+          1302,
+          2619
+        ],
+        "1": [
+          8490007,
+          48872,
+          978378,
+          7510327,
+          0,
+          1302,
+          110
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 31,
+      "max_power": 7,
+      "cases": 5,
+      "complete": 5,
+      "incomplete": 0,
+      "verified_residues": 40,
+      "roundtrip_gates": 175909794,
+      "seconds": 0.24416790200029936,
+      "public_parameters": [
+        "51",
+        "58",
+        "25",
+        "58"
+      ],
+      "public_baseline": [
+        "1326",
+        "44200",
+        "1668550",
+        "67292290",
+        "681203643",
+        "2079808418",
+        "1204760445",
+        "552146046"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          8490007,
+          48872,
+          978378,
+          7510327,
+          0,
+          1302,
+          110
+        ],
+        "2": [
+          53994869,
+          106781,
+          1956756,
+          52035203,
+          1608,
+          1302,
+          761
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 31,
+      "max_power": 7,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 40,
+      "roundtrip_gates": 3152261580,
+      "seconds": 4.16459713400036,
+      "public_parameters": [
+        "53",
+        "94",
+        "34",
+        "52"
+      ],
+      "public_baseline": [
+        "2553",
+        "88801",
+        "3489205",
+        "146381221",
+        "2104371671",
+        "38564963",
+        "713321734",
+        "525758961"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "4": [
+          262688465,
+          222599,
+          3913512,
+          258768827,
+          4824,
+          1302,
+          4477
+        ],
+        "5": [
+          367035263,
+          280508,
+          4891890,
+          362135639,
+          6432,
+          1302,
+          6335
+        ],
+        "3": [
+          158341667,
+          164690,
+          2935134,
+          155402015,
+          3216,
+          1302,
+          2619
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 31,
+      "max_power": 7,
+      "cases": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "verified_residues": 32,
+      "roundtrip_gates": 158929780,
+      "seconds": 0.21304674500061083,
+      "public_parameters": [
+        "40",
+        "65",
+        "2",
+        "5"
+      ],
+      "public_baseline": [
+        "10180",
+        "267800",
+        "7929740",
+        "250485716",
+        "1799701991",
+        "1922889797",
+        "1341407931",
+        "1544122792"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "1": [
+          8490007,
+          48872,
+          978378,
+          7510327,
+          0,
+          1302,
+          110
+        ],
+        "2": [
+          53994869,
+          106781,
+          1956756,
+          52035203,
+          1608,
+          1302,
+          761
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 31,
+      "max_power": 7,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 40,
+      "roundtrip_gates": 3569648772,
+      "seconds": 4.354641984999944,
+      "public_parameters": [
+        "52",
+        "38",
+        "44",
+        "45"
+      ],
+      "public_baseline": [
+        "1197",
+        "40443",
+        "1553685",
+        "63838425",
+        "587790002",
+        "352197481",
+        "1921513249",
+        "1257002513"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "4": [
+          262688465,
+          222599,
+          3913512,
+          258768827,
+          4824,
+          1302,
+          4477
+        ],
+        "5": [
+          367035263,
+          280508,
+          4891890,
+          362135639,
+          6432,
+          1302,
+          6335
+        ],
+        "3": [
+          158341667,
+          164690,
+          2935134,
+          155402015,
+          3216,
+          1302,
+          2619
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 31,
+      "max_power": 7,
+      "cases": 6,
+      "complete": 5,
+      "incomplete": 1,
+      "verified_residues": 40,
+      "roundtrip_gates": 765622300,
+      "seconds": 1.0098375910001778,
+      "public_parameters": [
+        "17",
+        "119",
+        "7",
+        "56"
+      ],
+      "public_baseline": [
+        "301",
+        "3274",
+        "40374",
+        "531718",
+        "7297134",
+        "103011574",
+        "1484333454",
+        "248693328"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          53994869,
+          106781,
+          1956756,
+          52035203,
+          1608,
+          1302,
+          761
+        ],
+        "3": [
+          158341667,
+          164690,
+          2935134,
+          155402015,
+          3216,
+          1302,
+          2619
+        ],
+        "1": [
+          8490007,
+          48872,
+          978378,
+          7510327,
+          0,
+          1302,
+          110
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 31,
+      "max_power": 7,
+      "cases": 5,
+      "complete": 4,
+      "incomplete": 1,
+      "verified_residues": 32,
+      "roundtrip_gates": 2626884650,
+      "seconds": 3.447530843000095,
+      "public_parameters": [
+        "38",
+        "110",
+        "2",
+        "7"
+      ],
+      "public_baseline": [
+        "11080",
+        "276781",
+        "7781205",
+        "233352583",
+        "847126332",
+        "137416068",
+        "112903226",
+        "868593958"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "4": [
+          262688465,
+          222599,
+          3913512,
+          258768827,
+          4824,
+          1302,
+          4477
+        ],
+        "5": [
+          367035263,
+          280508,
+          4891890,
+          362135639,
+          6432,
+          1302,
+          6335
+        ],
+        "3": [
+          158341667,
+          164690,
+          2935134,
+          155402015,
+          3216,
+          1302,
+          2619
+        ]
+      }
+    },
+    {
+      "label": "small",
+      "width": 31,
+      "max_power": 7,
+      "cases": 5,
+      "complete": 4,
+      "incomplete": 1,
+      "verified_residues": 32,
+      "roundtrip_gates": 657632562,
+      "seconds": 0.7998533660002067,
+      "public_parameters": [
+        "17",
+        "97",
+        "0",
+        "12"
+      ],
+      "public_baseline": [
+        "1110",
+        "12174",
+        "150454",
+        "1983420",
+        "27229930",
+        "384394764",
+        "1242653060",
+        "1558846841"
+      ],
+      "records": [],
+      "fixed_resources": {
+        "2": [
+          53994869,
+          106781,
+          1956756,
+          52035203,
+          1608,
+          1302,
+          761
+        ],
+        "3": [
+          158341667,
+          164690,
+          2935134,
+          155402015,
+          3216,
+          1302,
+          2619
+        ],
+        "1": [
+          8490007,
+          48872,
+          978378,
+          7510327,
+          0,
+          1302,
+          110
+        ]
+      }
+    }
+  ]
+}
