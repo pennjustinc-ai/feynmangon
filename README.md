@@ -2,7 +2,7 @@
 
 **A succinct reversible geometric information architecture**
 
-Experimental research prototype — v0.4.0 research snapshot (through Phase 13L).
+Experimental research prototype — v0.5.0 research snapshot (through Phase 13M).
 
 The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logical vertices and exact 1,268-bit addresses. It investigates reversible cyclic navigation, graph geodesic distance, sparse writable corrections to a procedural information field, multiscale aggregation, and geometric coordinate representations.
 
@@ -16,6 +16,12 @@ The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logi
 - Original CPU and device verification receipts.
 
 The implementation is externally scheduled, not an autonomous reversible CPU. The current sparse memory holds 12 independently writable 32-bit payloads, not a physically allocated cell at each logical address.
+
+## v0.5.0 research supplement — Phase 13M
+
+[13M — Exact finite-field observation by lattice-reduced charts](research/phase13/M/README.md) achieves conditional exact recovery with 2k fixed-width 1279-bit field residues, down from 8k in Phase 13K. A bijective LLL-derived address relabeling reduces the stencil width to W/N ≈ 7.4 × 10^−187; on a no-wrap chart, triangular moment conversion yields ordinary sparse moments without reconstructing the fourfold intermediate support. The observer accepts monitored raw field or structured additive writes, uses O(k) field operations per event, and needs no point queries during decoding. At k=12 its register payload is 3840 byte-aligned bytes, matching the conventional direct coefficient sketch (excluding offset and configuration).
+
+For fixed final support independent of a uniformly random chart offset, the probability of an unsafe coefficient is at most min(1,kW/N). This is a mathematical cut-failure bound, not a measured reliability rate. A deterministic majority fallback uses 2k(2k+1) registers. The original receipt and a fresh local run both report PASS_CONDITIONAL with 736 heterogeneous verification units; the forced-cut case was rejected. The finite-field root solver has capped retries and may fail or time out. No arbitrary pre-existing-field initialization, universal recovery, gate-level reversibility, or physical speedup is established. See [v0.5.0 release notes](docs/release-v0.5.0.md).
 
 ## v0.4.0 research supplement — Phases 13K–L
 

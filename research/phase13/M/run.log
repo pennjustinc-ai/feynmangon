@@ -1,0 +1,200 @@
+matched 0 0
+matched 0 1
+matched 0 2
+matched 1 0
+matched 1 1
+matched 1 2
+matched 2 0
+matched 2 1
+matched 2 2
+matched 4 0
+matched 4 1
+matched 4 2
+matched 8 0
+matched 8 1
+matched 8 2
+matched 12 0
+matched 12 1
+matched 12 2
+split retry cap
+split retry cap
+split retry cap
+split retry cap
+split retry cap
+split retry cap
+split retry cap
+{
+  "status": "PASS_CONDITIONAL",
+  "prime_bits": 1279,
+  "bad_fraction": 7.399996139470709e-187,
+  "k12_union_bound": 8.87999536736485e-186,
+  "lll_iterations": 271,
+  "setup_seconds": 0.3117439180000474,
+  "counts": {
+    "prime_certificate": 1,
+    "full_width_lattice_certificate": 1,
+    "exhaustive_cut_counts": 20,
+    "dense_raw_register_equivalence": 210,
+    "triangular_moment_checks": 210,
+    "small_dense_recoveries": 45,
+    "exact_undo_checks": 36,
+    "full_triangular_moment_checks": 162,
+    "full_chart_recoveries": 18,
+    "full_direct_recoveries": 18,
+    "full_raw_chart_recovery": 3,
+    "full_raw_13K_geometric_recovery": 3,
+    "forced_cut_counterexample": 1,
+    "disjoint_cut_certificates": 4,
+    "deterministic_majority_recoveries": 4
+  },
+  "total_verification_units": 736,
+  "benchmarks": {
+    "0": {
+      "chart": {
+        "decode_ms": 0.0867400001425267,
+        "update_ms": 0.4274999998870044,
+        "packed_bytes": 0,
+        "degrees": [
+          0,
+          0,
+          0
+        ]
+      },
+      "direct": {
+        "decode_ms": 0.0038449998100986704,
+        "update_ms": 0.005819000080009573,
+        "packed_bytes": 0,
+        "degrees": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "1": {
+      "chart": {
+        "decode_ms": 0.4548309998426703,
+        "update_ms": 1.0730369999691902,
+        "packed_bytes": 320,
+        "degrees": [
+          1,
+          1,
+          1
+        ]
+      },
+      "direct": {
+        "decode_ms": 0.027622000061455765,
+        "update_ms": 0.12608900010491197,
+        "packed_bytes": 320,
+        "degrees": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "2": {
+      "chart": {
+        "decode_ms": 37.04250700002376,
+        "update_ms": 1.7517430001134926,
+        "packed_bytes": 640,
+        "degrees": [
+          2,
+          2,
+          2
+        ]
+      },
+      "direct": {
+        "decode_ms": 14.34139299999515,
+        "update_ms": 0.26569800002107513,
+        "packed_bytes": 640,
+        "degrees": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "4": {
+      "chart": {
+        "decode_ms": 101.91222800017385,
+        "update_ms": 3.234573000099772,
+        "packed_bytes": 1280,
+        "degrees": [
+          4,
+          4,
+          4
+        ]
+      },
+      "direct": {
+        "decode_ms": 98.85957300002701,
+        "update_ms": 0.7247149999329849,
+        "packed_bytes": 1280,
+        "degrees": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "8": {
+      "chart": {
+        "decode_ms": 546.6016680002213,
+        "update_ms": 7.5006100000791776,
+        "packed_bytes": 2560,
+        "degrees": [
+          8,
+          8,
+          8
+        ]
+      },
+      "direct": {
+        "decode_ms": 437.99584899988986,
+        "update_ms": 1.6663050000715884,
+        "packed_bytes": 2560,
+        "degrees": [
+          8,
+          8,
+          8
+        ]
+      }
+    },
+    "12": {
+      "chart": {
+        "decode_ms": 921.2548810000953,
+        "update_ms": 12.57189899979494,
+        "packed_bytes": 3840,
+        "degrees": [
+          12,
+          12,
+          12
+        ]
+      },
+      "direct": {
+        "decode_ms": 933.2999030000337,
+        "update_ms": 2.9436090001127013,
+        "packed_bytes": 3840,
+        "degrees": [
+          12,
+          12,
+          12
+        ]
+      }
+    }
+  },
+  "raw_benchmark": {
+    "chart": {
+      "decode_ms": 97.35192199991616,
+      "update_ms": 0.6443350000608916,
+      "packed_bytes": 1280
+    },
+    "13K_geometric": {
+      "decode_ms": 1599.4230000001153,
+      "update_ms": 2.132081999889124,
+      "packed_bytes": 5120
+    }
+  },
+  "bad_chart_outcome": "rejected",
+  "elapsed_seconds": 15.244217979000041,
+  "scope": "exact field residues; conditional no-wrap theorem, random uniform offset bound for fixed independent support; synthetic CPU updates; no hardware or retrospective raw field initialization; inherited root solver capped retries"
+}
