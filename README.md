@@ -2,7 +2,7 @@
 
 **A succinct reversible geometric information architecture**
 
-Experimental research prototype — v0.1.0 release candidate.
+Experimental research prototype — v0.2.0 research update.
 
 The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logical vertices and exact 1,268-bit addresses. It investigates reversible cyclic navigation, graph geodesic distance, sparse writable corrections to a procedural information field, multiscale aggregation, and geometric coordinate representations.
 
@@ -16,6 +16,18 @@ The Feynmangon represents a cyclic graph with approximately 3.215 × 10^381 logi
 - Original CPU and device verification receipts.
 
 The implementation is externally scheduled, not an autonomous reversible CPU. The current sparse memory holds 12 independently writable 32-bit payloads, not a physically allocated cell at each logical address.
+
+## v0.2.0 research supplement — Phases 13A–F
+
+The independent CPU research extensions are now available in [research/phase13/](research/phase13/README.md). They do not change the Phase 12 reversible GPU implementation.
+
+- [13A](research/phase13/A/README.md) and [13B](research/phase13/B/README.md): exact distance-field correlation and quantized field aggregation.
+- [13C](research/phase13/C/README.md): exact Gram matrices, ranks and rational projections on structured implicit fields of dimension N; two aggregation kernels agree on 171 entries.
+- [13D](research/phase13/D/README.md): scale 1236 has rank N−1024; scale 256 completes the missing modes, establishing full rational span.
+- [13E](research/phase13/E/README.md): exact two-scale cyclic convolution identity f*u + g*v = δ₀, with polynomial-bit-complexity random access to dense coefficients for impulses and sparse targets.
+- [13F](research/phase13/F/README.md): an explicit N-element basis and exact minimization of supplementary support in the spectral quotient. Scale 512 needs one supplementary translate for an impulse rather than the optimum of 768 at scale 256. This does not optimize total support.
+
+The supplement includes source, mathematical arguments, archived receipts and integrity manifests. Fresh local verification completed for A, B, D and E; C and F exceeded the local rerun time budget. The original receipts remain available. No independent replication, physical reversibility, universal compression, general speedup or scientific priority is claimed. See [v0.2.0 release notes](docs/release-v0.2.0.md).
 
 ## Quick start
 
@@ -67,6 +79,7 @@ Original receipts: [packed](benchmarks/packed.json), [coordinate](benchmarks/coo
 | webgpu/ | Browser host, custom shader adapter and reproducible build |
 | benchmarks/ | Original experimental receipts and comparison |
 | docs/ | Reproduction guide, audit and roadmap |
+| research/phase13/ | Exact geometric aggregation, linear algebra, spectral analysis and synthesis |
 
 ## Scientific scope
 

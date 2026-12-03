@@ -1,0 +1,4 @@
+small checks passed
+full matrix dp 1.2538277919993561 72 99
+rank 16 17 residual float 1.0
+{'small_gram_projection_cases': 100, 'full_gram_entries_crosschecked': 171, 'full_invariance_uncached': 12, 'full_regional_gram_cases': 4, 'even_cycle_distance_rank_cases': 19}

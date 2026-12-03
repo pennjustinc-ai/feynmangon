@@ -1,0 +1,7 @@
+small passed {'bit_pair_cases': 11616, 'signed_affine_cases': 600, 'small_arcs_varied_scales': 6720, 'small_sparse_roundtrips': 300}
+64 full-width pairs passed
+full tests passed
+benchmark 1000 {'bit_pairs': 8845198.0, 'carry_dp': 810030.5, 'enumeration': 394631.0}
+benchmark 100000 {'bit_pairs': 9128992.25, 'carry_dp': 856252.75, 'enumeration': 42033130.0}
+benchmark full {'bit_pairs': 37452119.25, 'carry_dp': 28324318.75}
+{'bit_pair_cases': 11616, 'signed_affine_cases': 600, 'small_arcs_varied_scales': 6720, 'small_sparse_roundtrips': 300, 'full_scale_matrix': 64, 'full_random_arc_sparse_roundtrips': 24, 'unquantized_cubic_crosschecks': 3}
